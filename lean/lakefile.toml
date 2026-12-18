@@ -1,0 +1,9 @@
+name = "Class12"
+version = "0.1.0"
+defaultTargets = ["Class12","Class21"]
+
+[[lean_lib]]
+name = "Class12"
+
+[[lean_lib]]
+name = "Class21"

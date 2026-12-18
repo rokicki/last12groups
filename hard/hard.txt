@@ -1,0 +1,67 @@
+# The 65 length-12 presentations left open by the three standard passes.
+# Format as in results/class12.txt. See hard/README.md.
+aaa aababbbAB | FINITE | 86184 | ? | (C19 x PSL(2,8)) : C9 | EQ aaa abaBABBB
+aaa aabaBabbb | FINITE | 86184 | ? | (C19 x PSL(2,8)) : C9 | EQ aaa abaBABBB
+aaa aabaBaBBB | FINITE | 333 | ? | C37 : C9 | EQ aaa ababbbAB
+aaa aabaBBBAB | FINITE | 333 | ? | C37 : C9 | EQ aaa ababbbAB
+aaa aabABabbb | FINITE | 333 | ? | C37 : C9 | EQ aaa ababbbAB
+aaa aabABaBBB | FINITE | 86184 | ? | (C19 x PSL(2,8)) : C9 | EQ aaa abaBABBB
+aaa abababbaB | FINITE | 86184 | ? | (C19 x PSL(2,8)) : C9 | EQ aaa abaBABBB
+aaa abababbAB | FINITE | 333 | ? | C37 : C9 | EQ aaa ababbbAB
+aaa ababbbaBB | UNKNOWN | - | - | - | OPEN [class 1]
+aaa ababbbABB | INFINITE | - | - | - | LIS-D 6 [class 4]
+aaa ababbbbaB | UNKNOWN | - | - | - | OPEN [class 2]
+aaa ababbbbAB | INFINITE | - | - | - | LIS-D 21 [class 3]
+aaa abaBBaBBB | UNKNOWN | - | - | - | OPEN [class 5]
+aaa abaBBBBBB | INFINITE | - | - | - | LIS-D 14 [class 6]
+aaa abAbbbABB | INFINITE | - | - | - | LIS-D 4 [class 10]
+aaa abbaBBBBB | INFINITE | - | - | - | LIS-D 14 [class 8]
+aaa abbbaBBBB | INFINITE | - | - | - | LIS-D 14 [class 11]
+aaaa aababAbb | INFINITE | - | - | - | WT a^4,AABBABaB [class 15]
+aaaa aabaBabb | INFINITE | - | - | - | SC C(4)-T(4) [class 14]
+aaaa aabAbabb | INFINITE | - | - | - | WT a^4,AABABaBB [class 13]
+aaaa aabABAbb | INFINITE | - | - | - | SC C(4)-T(4) [class 14]
+aaaa ababAbaB | INFINITE | - | - | - | SC C(4)-T(4) [class 14]
+aaaa ababAbbb | FINITE | 11616000 | ? | ? | KBX [class 18]
+aaaa ababABBB | INFINITE | - | - | - | LEAN [class 21]
+aaaa ababbaBB | INFINITE | - | - | - | WT a^4,Cbb,ABACAc [class 16]
+aaaa ababbABB | INFINITE | - | - | - | WT a^4,Cbb,ABACac [class 20]
+aaaa ababbbaB | INFINITE | - | - | - | LIS-D 6 [class 17]
+aaaa ababbbAB | INFINITE | - | - | - | GH E(12,10) [class 19]
+aaaa abaBABBB | INFINITE | - | - | - | GH E(12,4) [class 22]
+aaaa abAbaBBB | INFINITE | - | - | - | LIS-D 12 [class 25]
+aaaa abABBaBB | INFINITE | - | - | - | WT a^4,abbc,accb [class 23]
+aaaaa ababbaB | INFINITE | - | - | - | GH E(10,3) [class 26]
+aaaaa abaBABB | INFINITE | - | - | - | GH E(10,3) [class 26]
+aabAb bbbbbbb | INFINITE | - | - | - | LIS-D 14 [class 29]
+aa abb acbcBcc | INFINITE | - | - | - | WT a^4,AABBABaB [class 15]
+aa abb acbCbcc | INFINITE | - | - | - | SC C(4)-T(4) [class 14]
+aa abb acBcbcc | INFINITE | - | - | - | WT a^4,AABABaBB [class 13]
+aa abb acBCBcc | INFINITE | - | - | - | SC C(4)-T(4) [class 14]
+aaa abb acbccc | INFINITE | - | - | - | LEAN [class 12]
+aaa abb acBCCC | UNKNOWN | - | - | - | OPEN [class 5]
+aaa abc aBBcBC | FINITE | 86184 | ? | (C19 x PSL(2,8)) : C9 | EQ aaa abaBABBB
+aaa abc aBBccb | FINITE | 333 | ? | C37 : C9 | EQ aaa ababbbAB
+aaa abc aBcccb | FINITE | 333 | ? | C37 : C9 | EQ aaa ababbbAB
+aaa abc aBCCCb | FINITE | 86184 | ? | (C19 x PSL(2,8)) : C9 | EQ aaa abaBABBB
+aaa bbc abaccc | INFINITE | - | - | - | LIS-D 14 [class 6]
+aaa bbc abCacc | INFINITE | - | - | - | LIS-D 14 [class 11]
+aaa bbc abCCac | INFINITE | - | - | - | LIS-D 14 [class 8]
+aaa bbc acaCbC | INFINITE | - | - | - | LIS-D 14 [class 8]
+aaa abbb acbcc | INFINITE | - | - | - | WT a^9,AAAbabb [class 9]
+aaa abbb acbCC | FINITE | 333 | ? | C37 : C9 | EQ aaa ababbbAB
+aaa abbb acBcc | INFINITE | - | - | - | WT a^9,AAAbAbb [class 30]
+aaa abbb acBCC | FINITE | 86184 | ? | (C19 x PSL(2,8)) : C9 | EQ aaa abaBABBB
+aaa abbc aBCbC | UNKNOWN | - | - | - | OPEN [class 5]
+aaa abbc aBCCb | UNKNOWN | - | - | - | OPEN [class 5]
+aaa abbc acbCb | INFINITE | - | - | - | LIS-D 4 [class 10]
+aaa abbc acbCC | FINITE | 333 | ? | C37 : C9 | EQ aaa ababbbAB
+aaa bbbc abacc | INFINITE | - | - | - | LIS-D 14 [class 6]
+aaa bbbc abCac | INFINITE | - | - | - | LIS-D 14 [class 11]
+aaa bcbC abbac | INFINITE | - | - | - | LIS-D 8 [class 7]
+aab aBBB acaCC | INFINITE | - | - | - | LIS-D 14 [class 29]
+aab aBBB acbcc | INFINITE | - | - | - | SC C(3)-T(6) [class 28]
+aab aBBB acBCC | INFINITE | - | - | - | LIS-D 8 [class 27]
+aab aBBB bcbCC | INFINITE | - | - | - | LIS-D 14 [class 29]
+aab bbbb acbcc | INFINITE | - | - | - | LIS-D 4 [class 24]
+aaaa abbc accb | INFINITE | - | - | - | WT a^4,abbc,accb [class 23]

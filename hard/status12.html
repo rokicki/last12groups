@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Length-12 presentations: open cases</title>
+<meta name="claude:search" content="Status report on classifying all group presentations of total relator length 12 as finite or infinite. It shows the largest finite group found so far, the counts of finite, infinite and undecided presentations, and a table of the undecided classes with what coset enumeration, Knuth-Bendix completion and low-index quotient searches have found for each. A plain technical report page with one wide table.">
+<style>
+/* layout: one column report; summary band first, then one dense table that scrolls sideways on its own */
+:root{
+  --bg:#f6f7f9; --panel:#ffffff; --ink:#1c2430; --muted:#5d6878; --line:#d9dee6;
+  --accent:#1f5fa8; --good:#1d7a4f; --warn:#a8650a; --bad:#a63232; --chip:#eef1f5;
+  --display:"IBM Plex Serif",Georgia,serif; --body:"IBM Plex Sans",system-ui,sans-serif; --mono:"IBM Plex Mono",ui-monospace,Menlo,monospace;
+}
+@media (prefers-color-scheme: dark){
+  :root:not([data-theme="light"]){
+    --bg:#12161c; --panel:#1a2029; --ink:#e4e9f0; --muted:#98a3b3; --line:#2c3541;
+    --accent:#7fb2ee; --good:#5cc392; --warn:#e0a850; --bad:#ee8a8a; --chip:#232b36; color-scheme:dark;
+  }
+}
+:root[data-theme="dark"]{
+  --bg:#12161c; --panel:#1a2029; --ink:#e4e9f0; --muted:#98a3b3; --line:#2c3541;
+  --accent:#7fb2ee; --good:#5cc392; --warn:#e0a850; --bad:#ee8a8a; --chip:#232b36; color-scheme:dark;
+}
+*{box-sizing:border-box}
+html,body{margin:0}
+body{background:var(--bg);color:var(--ink);font-family:var(--body);font-size:15px;line-height:1.5}
+main{max-width:1180px;margin:0 auto;padding:28px 20px 56px;display:flex;flex-direction:column;gap:26px}
+h1{font-family:var(--display);font-weight:500;font-size:28px;line-height:1.2;margin:0;text-wrap:balance}
+h2{font-family:var(--display);font-weight:500;font-size:19px;margin:0 0 10px;text-wrap:balance}
+p{margin:0;max-width:68ch}
+.sub{color:var(--muted);font-size:14px;margin-top:6px}
+code,.m{font-family:var(--mono);font-size:13px}
+.band{display:grid;grid-template-columns:minmax(260px,1.4fr) repeat(3,minmax(120px,1fr));gap:12px}
+.tile{background:var(--panel);border:1px solid var(--line);border-radius:6px;padding:14px 16px}
+.tile .k{font-size:12px;letter-spacing:.04em;text-transform:uppercase;color:var(--muted)}
+.tile .v{font-family:var(--display);font-size:26px;font-variant-numeric:tabular-nums;margin-top:2px}
+.tile .n{font-size:13px;color:var(--muted);margin-top:4px}
+.lead{border-left:4px solid var(--accent)}
+.lead .v{font-size:30px}
+.wrap{overflow-x:auto;background:var(--panel);border:1px solid var(--line);border-radius:6px}
+table{border-collapse:collapse;width:100%;min-width:980px;font-size:13.5px}
+th,td{text-align:left;vertical-align:top;padding:9px 12px;border-bottom:1px solid var(--line)}
+th{font-weight:600;font-size:12px;letter-spacing:.03em;text-transform:uppercase;color:var(--muted);background:var(--chip);position:sticky;top:0}
+tr:last-child td{border-bottom:0}
+td.num{font-variant-numeric:tabular-nums;white-space:nowrap}
+.pill{display:inline-block;padding:1px 8px;border-radius:999px;font-size:12px;font-weight:500;background:var(--chip);white-space:nowrap}
+.run{color:var(--accent)} .cap{color:var(--warn)} .none{color:var(--muted)} .hot{color:var(--bad);font-weight:600}
+tr.head td{border-bottom:0;padding-bottom:4px}
+tr.head td:first-child code{font-weight:500;font-size:14px}
+tr.detail td{padding:2px 12px 16px;border-bottom:2px solid var(--line)}
+tr.detail p{max-width:105ch;margin:5px 0 0;color:var(--ink)}
+tr.detail b{font-weight:600;color:var(--muted)}
+.also{color:var(--muted);font-size:12.5px;margin-top:3px}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+ul{margin:0;padding-left:20px;max-width:68ch} li{margin:3px 0}
+.small table{min-width:520px}
+@media (max-width:760px){.band{grid-template-columns:1fr 1fr}.lead{grid-column:1/-1}.two{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<main>
+<header>
+  <p><strong>Historical snapshot.</strong> Classes 12 and 21 have since been proved infinite. See the <a href="../README.md">current overview</a>.</p>
+  <h1>Length 12 as of 17 December 2026</h1>
+  <p class="sub">Snapshot of 17 December 2026. All 53,700 canonical presentations of length 12 are being classified as finite (with order) or infinite.</p>
+</header>
+
+<section class="band">
+  <div class="tile lead">
+    <div class="k">Largest finite group so far</div>
+    <div class="v">30,020,760</div>
+    <div class="n">= 2<sup>3</sup> · 3<sup>3</sup> · 5 · 7 · 11 · 19<sup>2</sup>, from <code>aaa, ababAbbaB</code> (also <code>aaa, ababbAbaB</code> and <code>aaa, abaBABaBB</code>). Proved by coset enumeration over the trivial subgroup. Not yet identified; not yet checked that the three are the same group.</div>
+  </div>
+  <div class="tile"><div class="k">Finite</div><div class="v">33,031</div><div class="n">61.5%</div></div>
+  <div class="tile"><div class="k">Infinite</div><div class="v">20,661</div><div class="n">38.5%</div></div>
+  <div class="tile"><div class="k">Undecided</div><div class="v">8</div><div class="n">5 classes, 5 groups</div></div>
+</section>
+
+<section>
+  <h2>The undecided classes</h2>
+  <p class="sub" style="margin:0 0 12px">Presentations that simplify to the same two-generator form are one entry; the notes under each entry say what the group is, what is known, and what has failed. Capital letters are inverses. A finite quotient is a lower bound on the order if the group is finite.</p>
+  <div class="wrap">
+  <table>
+    <thead><tr>
+      <th>Presentation</th><th>Abelian&shy;isation</th>
+      <th>Coset enumeration (Todd-Coxeter)</th><th>Knuth-Bendix (kbx)</th>
+      <th>Largest finite quotient known</th><th>All subgroups searched to index</th><th>Nested low-index</th>
+    </tr></thead>
+    <tbody>
+    <tr class="head"><td><code>aaa, ababbbaBB</code></td><td class="m">2 × 3</td>
+      <td><span class="none">no result at 1,000M cosets</span></td>
+      <td><span class="pill cap">not confluent at 150M rules</span></td>
+      <td class="num">2,294,218,080</td><td class="num">36</td><td>nothing to depth 16 × 10</td></tr>
+    <tr class="detail"><td colspan="7"><p><b>What it is.</b> A quotient of C3 * Z by one relator of the form (ab)(ab<sup>3</sup>)(ab<sup>-2</sup>). No match found in the literature. (ab)<sup>6</sup> = 1 holds in the group.</p>
+<p><b>Finite quotients.</b> Normal subgroups of index up to 20,000 have index 1, 2, 3, 6, 57, 114, 5040, 10080, 15120, 15120. Above the order-114 quotient the kernel has abelianisation 11<sup>3</sup> and the 11-quotient tower stops there, giving 114 × 11<sup>3</sup> = 151,734. Separately, the group maps onto S<sub>7</sub> (order 5040; a → (2,5,3)(4,6,7), b → (1,2,3,4)(5,6,7)), and the kernel of that map has abelianisation 2 × 3 × 3, giving a quotient of order 5040 × 18 = 90,720 (an earlier version of this page said 45,360). The two quotients share only C6, so together they give a quotient of order 151,734 × 90,720 / 6 = 2,294,218,080, found on 16 December. If the group is finite its order is a multiple of that. The kernel of the 151,734 quotient is perfect, and the kernel of the 90,720 quotient has abelianisation C19, which is already accounted for by the other side; so neither quotient extends by a further abelian layer. The abelianisation of the kernel of the combined quotient itself (index 2,294,218,080) is out of reach and unknown. The order of b is 38 in the first and 456 in the combined quotient. No simple quotient of order up to 12 million.</p>
+<p><b>Why the infinite-proofs fail.</b> The exponents 1, 3, −2 sum to zero, which defeats the weight test in every form we tried; adding power relators cannot repair that. No low-index subgroup with infinite abelianisation to index 36, nor in nested searches.</p>
+<p><b>Why the finite-proofs fail.</b> Coset enumeration over &lt;a&gt; and &lt;b&gt; overflows at 1,000M cosets; Knuth-Bendix is not confluent at 30M rules. Knuth-Bendix is also not confluent at 150M rules. MAF found no automatic structure (all runs hit the time cap). The curvature test on presentations of subgroups up to index 24 never passes.</p>
+<p><b>Permutation representation.</b> The quotient of order 2,294,218,080 acts faithfully on 5,892 points: 1,254 points carrying the order-151,734 quotient and 4,638 points (orbits of 6, 42, 270 and 4,320) carrying the order-90,720 one. Relators and group order verified in GAP on two machines; the degree is not claimed minimal. In it a, b, ab have orders 3, 456, 6. Generators are in <code>work/n12/from_laptop_1216/Q.g</code>. The older file <code>perm/perm_1.g</code> (151,734 only) is written for the form <code>AAA, ABABBBAbb</code>, so its generators satisfy the relators here only after inverting both.</p>
+<p><b>Adding one relator.</b> Every extra relator tried gives a finite group that is a quotient already known: any word of length up to 10 gives at most 114; the words of length 11 to 16 that survive pruning by a 3-million-rule Knuth-Bendix prefix give at most 151,734 (then 45,360 and 30,240), with no enumeration left undecided. So no single short relator leads to a new quotient.</p>
+<p><b>Conjugation relations.</b> In the 151,734 quotient there are 34 short pairs (z, w) with w z w<sup>-1</sup> = z<sup>k</sup>, k ≠ 1, the kind of relation that gave torsion in the length-11 proof. All 34 fail in the larger quotient, so they are false in the group; that is why Knuth-Bendix proved none of them at 150M rules. In the larger quotient there is no such pair at all with z of length up to 7 and w up to 8. Allowing z to be a power of a short word gives 9,295 pairs, but the subgroup ⟨z, w⟩ then has index at least 1,006,236, and coset enumeration over ten of them overflowed at 500M cosets. So the route that worked at length 11 has no short starting point here.</p>
+<p><b>Stopped on 16 December</b> to free the large machine: normal subgroups to index 100,000 and 500,000 (no output after two days); simple-quotient search on its index-3 kernel (clear to about 2.4 million). The simple-quotient search on the group itself finished earlier: none up to 12 million.</p></td></tr>
+    <tr class="head"><td><code>aaaa, ababABBB</code></td><td class="m">4</td>
+      <td><span class="none">no result at 1,000M cosets</span></td>
+      <td><span class="pill cap">not confluent at 150M rules</span></td>
+      <td class="num">24 × 2<sup>195</sup> ≈ 10<sup>60</sup></td><td class="num">36</td><td>nothing (ran out of memory; rerunning)</td></tr>
+    <tr class="detail"><td colspan="7"><p><b>What it is.</b> A quotient of C4 * Z by the relator abab·a<sup>-1</sup>b<sup>-3</sup>. No match found in the literature.</p>
+<p><b>Finite quotients.</b> Every normal subgroup found (index up to 2,000) has index 2<sup>k</sup> or 3 × 2<sup>k</sup>: 1, 2, 4, 6, 12, 24, 48 (three), 96, 192, 384, 768 (two), 1536 (two). The kernel of the order-24 quotient has abelianisation 2<sup>5</sup>, and its 2-quotients by class have order 2<sup>5</sup>, 2<sup>14</sup>, 2<sup>28</sup>, 2<sup>43</sup>, 2<sup>64</sup>, 2<sup>94</sup>, 2<sup>127</sup>, 2<sup>155</sup>, 2<sup>181</sup>, 2<sup>193</sup>, 2<sup>195</sup>, and then stop. So the largest 2-group quotient of that kernel has order exactly 2<sup>195</sup>, and the group has a quotient of order 24 × 2<sup>195</sup>. The order of b in the largest quotient we hold explicitly (12,288) is 32.</p>
+<p><b>Reading.</b> A tower that terminates says nothing about infiniteness either way: the group could be this finite 2-group extension, or have further quotients that are not of 2-power index over these. No simple quotient of order up to 12 million.</p>
+<p><b>What fails.</b> Weight test and the walrus hyperbolicity test; coset enumeration to 1,000M cosets; Knuth-Bendix to 30M rules; low-index search to index 36; MAF (time cap, no automatic structure); the curvature test on 471 subgroup presentations up to index 24 (no pass).</p>
+<p><b>Confirmed.</b> A second 2-tower, started above one of the 1536 quotients, terminated at 1536 × 2<sup>189</sup>, which is 24 × 2<sup>195</sup> again.</p>
+<p><b>Permutation representation.</b> None yet for the full 24 × 2<sup>195</sup> quotient. The 2-group has centre 2<sup>25</sup> (elementary abelian), so a faithful action needs several orbits; the computation was not finished. The largest quotient held explicitly is the group with (ABABB)<sup>4</sup> added, of order 100,663,296 = 24 × 2<sup>22</sup>, by coset enumeration.</p>
+<p><b>Adding one relator.</b> Any word of length up to 10 gives at most 12,288; pruned words of length 11 to 16 give at most 1,572,864 = 24 × 2<sup>16</sup>; retried power relators give 100,663,296 (above) and 3,145,728 for (AABB)<sup>4</sup>. All are of the form 24 × 2<sup>k</sup> or 3 × 2<sup>k</sup>, so nothing outside the known tower. The only undecided cases are a few power relators: with (Ab)<sup>6</sup> added, Knuth-Bendix is not confluent at 400M rules; with b<sup>16</sup> added the run was stopped at 362 GB of memory.</p>
+<p><b>Conjugation relations.</b> Of 124 candidate relations w z w<sup>-1</sup> = z<sup>k</sup> taken from a finite quotient, four were proved, and all four are trivial consequences of a<sup>4</sup> = 1.</p>
+<p><b>Stopped on 16 December</b> to free the large machine: normal subgroups to index 100,000 and 500,000, and a nested low-index search with more memory (no output from either after two days).</p></td></tr>
+    <tr class="head"><td><code>aaa, abb, acbccc</code></td><td class="m">3 × 8</td>
+      <td><span class="none">no result at 1,000M cosets</span></td>
+      <td><span class="pill cap">not confluent at 150M rules</span></td>
+      <td class="num">1512 × 3<sup>21</sup> × 8 ≈ 1.3 × 10<sup>14</sup>; also sections 5<sup>2</sup> and 73</td><td class="num">20</td><td>nothing to depth 12 × 8</td></tr>
+    <tr class="detail"><td colspan="7"><p><b>What it is.</b> Eliminating a gives <code>b<sup>6</sup>, c<sup>3</sup>b<sup>-2</sup>cb</code>: the cyclic group C6 = &lt;b&gt; with one new generator c and a relator of length four in c. This is case (K6−) in the published asphericity tables for length-four relative presentations (Baik–Bogley–Pride; Aldwaik–Edjvet; survey by Bogley–Edjvet–Williams), where it is listed as unresolved. Its neighbour in that table is our <code>aa, abbb, acbccc</code>, finite of order 24,530,688.</p>
+<p><b>Finite quotients.</b> The richest of the five. Normal subgroups of index up to 20,000: 1, 2, 3, 4, 6, 6, 8, 12, 12, 18, 24, 24, 36, 72, 600, 1512, 1752, 1800, 3024, 5256, 6048, 9072, 12096, 18144. The kernel of the order-1512 quotient has abelianisation 3<sup>7</sup> × 8; its largest 3-quotient is 3<sup>21</sup> (class 2, exponent 9) and its largest 2-quotient is 2<sup>3</sup>, giving a quotient of order 1512 × 3<sup>21</sup> × 8 = 126,528,432,343,488. In that quotient b has order 648 and ab has order 216. Other quotients involve 5<sup>2</sup> (order 600) and 73 (order 1752), so the kernel is not nilpotent.</p>
+<p><b>What fails.</b> Weight test; coset enumeration to 1,000M cosets; Knuth-Bendix to 30M rules, and to 150M rules when asked to prove specific torsion relations (none proved); low-index search to index 20; the curvature test on subgroup presentations up to index 18 (no pass). MAF on ten input variants: no automatic structure. No simple quotient of order up to 12 million.</p>
+<p><b>Permutation representation.</b> The quotient of order 126,528,432,343,488 acts faithfully on 134,568 points in two orbits: 122,472 points carrying 1512 × 3<sup>21</sup>, and 12,096 points carrying 1512 × 8 (regular). Relators and order verified; the degree is not claimed minimal. The top group of order 1512 is PSL(2,8):C3. Orders of a, b, ab, [a,b]: 3, 648, 216, 81. Generators are in <code>work/n12/perm/perm_12p3.g</code> and <code>perm_12p2.g</code>.</p>
+<p><b>Adding one relator.</b> Any word of length up to 10 gives at most 1,752; pruned words of length 11 to 16 give at most 883,008 (= 12,096 × 1,752 / 24, a combination of two known quotients) and 131,400. Nothing unexplained. Undecided: with b<sup>15</sup>, b<sup>16</sup>, (Ab)<sup>6</sup> or (Abbbb)<sup>3</sup> added (two-generator form <code>AAA, ABBBBABBBaB</code>), Knuth-Bendix is not confluent at 400M rules; with b<sup>14</sup> added the group has order 6.</p>
+<p><b>Conjugation relations.</b> Only six candidates, all with k = −1, and all six proved by Knuth-Bendix. Four are the defining relator restated (ab inverts Ab<sup>4</sup>). The other two say that ababbb inverts ABBabb; whether that element is nontrivial of infinite order, or leads anywhere, has not been examined.</p>
+<p><b>Stopped on 16 December</b> to free the large machine: normal subgroups to index 100,000 and 500,000 (no output after two days).</p></td></tr>
+    <tr class="head"><td><code>aaa, abaBBaBBB</code></td><td class="m">3 × 4</td>
+      <td><span class="none">no result at 1,000M cosets</span></td>
+      <td><span class="pill cap">not confluent at 150M rules</span></td>
+      <td class="num">156 × 3<sup>79</sup> ≈ 8 × 10<sup>39</sup> (no normal subgroup of index up to 500,000 outside this tower)</td><td class="num">32</td><td>nothing to depth 20 × 12</td></tr>
+    <tr class="detail"><td colspan="7"><p><b>What it is.</b> A quotient of C3 * Z by (ab)(ab<sup>-2</sup>)(ab<sup>-3</sup>). Four presentations in the list give this group: this one, <code>aaa, abb, acBCCC</code>, <code>aaa, abbc, aBCbC</code> and <code>aaa, abbc, aBCCb</code>. No match found in the literature.</p>
+<p><b>Finite quotients.</b> Normal subgroups of index up to 500,000 (search complete): 1, 2, 3, 4, 6, 12, 39, 78, 156, then one more at 113,724 = 156 × 3<sup>6</sup>, which is the first layer of the tower below, and nothing else. The kernel of the order-156 quotient has abelianisation 3<sup>6</sup>, and its 3-quotient tower terminates at 3<sup>79</sup>, giving a quotient of order 156 × 3<sup>79</sup> ≈ 7.7 × 10<sup>39</sup>. The order of b in the order-156 quotient is 52. No simple quotient of order up to 12 million.</p>
+<p><b>Reading.</b> Same shape as <code>aaaa, ababABBB</code>: a small soluble top and then one very large p-layer that stops. The only normal subgroups below index 500,000 are the nine small ones and the first tower layer, which is why low-index methods see nothing.</p>
+<p><b>What fails.</b> Weight test (exponents 1, −2, −3 with 1 + 2 − 3 = 0); coset enumeration to 1,000M cosets; Knuth-Bendix to 30M rules; low-index search to index 32 and nested to depth 20 × 12; MAF (time cap); the curvature test on subgroup presentations up to index 24 (no pass).</p>
+<p><b>Permutation representation.</b> Not feasible so far. The 3-group of order 3<sup>79</sup> has class 6 and centre 3<sup>15</sup>; a faithful action needs at least two orbits, and the best subgroups found have index 3<sup>20</sup>, a degree of about 10<sup>12</sup>. No lower bound on the true minimal degree is proved.</p>
+<p><b>Adding one relator.</b> Every extra relator tried (all words to length 10, pruned words of length 11 to 16) gives a finite group of order at most 156, with none undecided.</p>
+<p><b>Conjugation relations.</b> 132 candidates from the order-156 quotient; none proved at 150M rules.</p>
+<p><b>Stopped on 16 December</b> to free the large machine: simple-quotient search on its index-3 subgroup (clear to about 2.4 million; largest quotient of that subgroup found by low-index search to index 16 is 13).</p></td></tr>
+    <tr class="head"><td><code>aaa, ababbbbaB</code></td><td class="m">3 × 4</td>
+      <td><span class="none">no result at 1,000M cosets</span></td>
+      <td><span class="pill run">running: 7,100M rules, no collapse</span></td>
+      <td class="num">228 (no other quotient of order up to 500,000)</td><td class="num">36</td><td>nothing to depth 20 × 12</td></tr>
+    <tr class="detail"><td colspan="7"><p><b>What it is.</b> F<sup>4</sup>(3) ⋊ C3, where F<sup>k</sup>(3) = &lt;x<sub>0</sub>, x<sub>1</sub>, x<sub>2</sub> | x<sub>i</sub>x<sub>i+1</sub><sup>k</sup> = x<sub>i+2</sub>&gt; is a fractional Fibonacci group (Chinyere–Williams, 2022). They prove F<sup>2</sup>(3) has order 112 and F<sup>3</sup>(3) order 3528 (our <code>aaa, ababbaB</code> = 336 and <code>aaa, ababbbaB</code> = 10,584), and leave k ≥ 4 open.</p>
+<p><b>Finite quotients.</b> Normal subgroups of index up to 500,000 (search complete): 1, 2, 3, 4, 6, 12, 57, 114, 228, and nothing else. The index-228 subgroup D is the normal closure of w = (b<sup>4</sup>a)<sup>3</sup>. We proved w<sup>2</sup> = 1 by Knuth-Bendix (61 s), in line with their theorem, so D is generated by involutions; and D is perfect, so there are no p-quotient towers to climb. For k = 2 and 3 the corresponding D is small (order 8 and 98); for k = 4 its order is unknown. The order of b in the order-228 quotient is 76. No simple quotient of the group up to 12 million, nor of F<sup>4</sup>(3) itself up to about 2 million.</p>
+<p><b>Reading.</b> Everything hinges on the perfect subgroup D (10 generators, 85 relators). If D is trivial the group has order 228; if D has any nontrivial finite quotient, the group has a finite quotient of order above 500,000.</p>
+<p><b>What fails.</b> Weight test (exponents 1, 4, −1); coset enumeration to 1,000M cosets, also with w<sup>2</sup> added; Knuth-Bendix to 30M rules (100M with w<sup>2</sup> added); low-index search to index 36 and nested to depth 20 × 12; MAF (time cap); the curvature test on subgroup presentations up to index 24 (no pass).</p>
+<p><b>Permutation representation.</b> The only finite quotient known has order 228, so the only representation is that group itself (regular, on 228 points). The order of b there is 76.</p>
+<p><b>Adding one relator.</b> Every extra relator tried (all words to length 10, and the 9,245 pruned words of length up to 16) gives a finite group of order at most 228, with none undecided. That is consistent with the group having order 228, and equally with D being a large or infinite perfect group that any short relator happens to kill.</p>
+<p><b>Conjugation relations.</b> 136 candidates from the order-228 quotient; none proved at 150M rules.</p>
+<p><b>Search aimed at D.</b> D has a nontrivial finite quotient exactly when some subgroup H between D and the whole group maps onto a group A with S ≤ A ≤ Aut(S), S simple. There are eleven such H up to conjugacy besides D itself. No hit so far: the six two-generator H are clear for all S of order up to 500,000 (running, now at 1.3 million); the two three-generator H through A<sub>8</sub>; the three with four to six generators only through PSL(2,7). The case H = D (ten generators) is too slow to search directly. HAP’s asphericity test could not be run (needs polymake).</p>
+<p><b>Running.</b> A 40-thread Knuth-Bendix completion of this group on the large machine: 7,100 million rules and 791 GB at 21:35 PST on 16 December, no collapse yet. The simple-quotient searches above were stopped on 16 December to make room for it. The low-index search on D itself found nothing to index 5.</p></td></tr>
+    </tbody>
+  </table>
+  </div>
+</section>
+
+<section>
+  <h2>Settled on 8 and 9 December: twelve classes are infinite</h2>
+  <p class="sub" style="margin:0 0 12px">Three are Gilbert-Howie groups extended by a shift; their infiniteness rests on a published asphericity theorem that we cite and have not re-derived. The other nine are proved by a curvature (weight) test on a 2-complex built from the presentation, checked exactly by program; none of the 1,444 known finite groups of the same shape passes that test.</p>
+  <div class="wrap">
+  <table>
+    <thead><tr><th>Presentation</th><th>What it is / how it is proved infinite</th><th>Largest finite quotient seen</th></tr></thead>
+    <tbody>
+    <tr><td><code>aaaa, abaBABBB</code></td><td>H(12,4) ⋊ C12; cited asphericity theorem</td><td class="num">414,593,128,857,600</td></tr>
+    <tr><td><code>aaaa, ababbbAB</code></td><td>H(12,10) ⋊ C12; cited asphericity theorem</td><td class="num">638,976</td></tr>
+    <tr><td><code>aaaaa, ababbaB</code><div class="also">+ <code>aaaaa, abaBABB</code></div></td><td>H(10,3) ⋊ C10; cited asphericity theorem</td><td class="num">277,200</td></tr>
+    <tr><td><code>aab, aBBB, acbcc</code><div class="also">= <code>a<sup>7</sup>, aabbAB</code></div></td><td>Seven generators x<sub>i</sub> with x<sub>i</sub>x<sub>i+1</sub>x<sub>i+3</sub> = 1, extended by C7: a lattice in a triangle building (Fano plane). Also passes the weight test (C(3)-T(6))</td><td class="num">60,480</td></tr>
+    <tr><td><code>aaaa, aabaBabb</code><div class="also">+ 4 more</div></td><td>Four generators with x<sub>i</sub>x<sub>i</sub> = x<sub>i+1</sub>x<sub>i+2</sub><sup>-1</sup>, extended by C4; small cancellation C(4)-T(4)</td><td class="num">241,864,704,000</td></tr>
+    <tr><td><code>aaaa, aabAbabb</code><div class="also">+ <code>aaaa, aababAbb</code>, <code>aa, abb, acBcbcc</code>, <code>aa, abb, acbcBcc</code></div></td><td>Weight test, weights 1/2 (C(4)-T(4) type)</td><td class="num">518,400</td></tr>
+    <tr><td><code>aaaa, abABBaBB</code><div class="also">+ <code>aaaa, abbc, accb</code></div></td><td>Weight test on the three-generator form</td><td class="num">508,032</td></tr>
+    <tr><td><code>aaaa, ababbABB</code></td><td>Weight test after adding c = b<sup>2</sup></td><td class="num">972</td></tr>
+    <tr><td><code>aaaa, ababbaBB</code></td><td>Weight test after adding c = b<sup>2</sup>; nontriviality by a curvature argument, since no finite quotient beyond C4 is known</td><td class="num">4</td></tr>
+    <tr><td><code>aaa, abbb, acbcc</code></td><td>= <code>a<sup>9</sup>, AAAbabb</code>; weight test, weights 1/3 (C(3)-T(6) type)</td><td class="num">27</td></tr>
+    <tr><td><code>aaa, abbb, acBcc</code></td><td>= <code>a<sup>9</sup>, AAAbAbb</code>; same</td><td class="num">27</td></tr>
+    </tbody>
+  </table>
+  </div>
+  <p class="sub" style="margin-top:10px">The same Gilbert-Howie identification shows the length-11 record group of order 2,361,960 is H(8,3) ⋊ C8.</p>
+</section>
+
+<section class="two">
+  <div>
+    <h2>How to read the columns</h2>
+    <ul>
+      <li><b>Coset enumeration.</b> Over the trivial subgroup with 200 million cosets (GAP), over the cyclic subgroup of each short word (length up to 8) up to 400 million, and over the subgroups generated by a and by b with a 1,000-million-coset table (ACE, two strategies). A finite index would settle the group; none was found.</li>
+      <li><b>Knuth-Bendix.</b> kbx runs per class, the longest capped at 150 million rules. Hitting the cap says nothing about finiteness. A second run with torsion goals on <code>aaaa, aabaBabb</code> reached 400 million rules without finishing.</li>
+      <li><b>Largest finite quotient.</b> From all subgroups up to the stated index (GAP), extended by p-quotient towers of the kernels of small quotients. A finite quotient is a lower bound on the order if the group is finite. No simple-group quotient of order up to 12 million exists for any of the five.</li><li><b>Record of methods.</b> How each of the 53,700 presentations was decided is kept in <code>work/n12/class12.txt</code> (one line each) and <code>hard12.md</code> (the 65 hard ones, with certificates).</li>
+      <li><b>Adding one relator.</b> The group plus one extra word, by coset enumeration over the trivial subgroup. Candidates are pruned with the rules of a Knuth-Bendix prefix: a word containing the left side of a rule is conjugate to an earlier word. 7,592 words of length up to 10 and 63,899 of length 11 to 16 across the five classes.</li>
+      <li><b>Conjugation relations.</b> Short words z, w with w z w<sup>-1</sup> = z<sup>k</sup> in a known finite quotient, then tested in the group by Knuth-Bendix. With w of finite order such a relation forces z to have finite order; this was the first step of the length-11 proof.</li>
+      <li><b>Curvature test on subgroups.</b> The weight test that proved nine classes infinite, applied to Tietze-simplified presentations of all subgroups up to the stated index.</li>
+      <li><b>Normal subgroups.</b> Found with the LINS package up to the stated index; a complete search to index n rules out further quotients of order up to n.</li>
+      <li><b>Nested low-index.</b> Subgroups of low-index subgroups, reaching index in the hundreds, with the same infiniteness tests. Depth 16 × 10 means index up to 16, then up to 10 inside each.</li>
+    </ul>
+  </div>
+  <div class="small">
+    <h2>Largest finite groups found at length 12</h2>
+    <div class="wrap">
+    <table>
+      <thead><tr><th>Order</th><th>Example</th><th>Proof</th></tr></thead>
+      <tbody>
+      <tr><td class="num">30,020,760</td><td><code>aaa, ababAbbaB</code></td><td>coset enumeration</td></tr>
+      <tr><td class="num">24,530,688</td><td><code>aa, abbb, acbccc</code></td><td>coset enumeration</td></tr>
+      <tr><td class="num">11,616,000</td><td><code>aaaa, ababAbbb</code></td><td>Knuth-Bendix, one run; coset-enumeration cross-check has not finished (no result at 40M cosets over cyclic subgroups)</td></tr>
+      <tr><td class="num">2,361,960</td><td><code>aa, abb, bcbccbC</code></td><td>coset enumeration; the length-11 record order</td></tr>
+      <tr><td class="num">884,736</td><td><code>aaa, ababAbbAB</code></td><td>coset enumeration</td></tr>
+      </tbody>
+    </table>
+    </div>
+    <p class="sub" style="margin-top:10px">For comparison, the largest at length 11 is 2,361,960. Fifteen length-12 presentations are the two hard length-11 groups again (orders 86,184 and 333).</p>
+  </div>
+</section>
+</main>
+</body>
+</html>

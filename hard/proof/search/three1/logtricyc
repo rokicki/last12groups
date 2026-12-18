@@ -1,0 +1,19 @@
+A t generators 23760 fixed 11 reps 720 known (array([10], dtype=int32), array([1], dtype=int32))
+B t generators 8424 fixed 18 reps 2808 known (array([6], dtype=int32), array([1], dtype=int32))
+A a generators 23760 fixed 11 reps 720 known (array([10], dtype=int32), array([1], dtype=int32))
+B a generators 8424 fixed 18 reps 2808 known (array([6], dtype=int32), array([1], dtype=int32))
+N 5 2
+A both 0 B t,a 0 0 combined 0
+counts []
+N 7 45
+A both 4 B t,a 2 2 combined 2
+counts [((10, 6, 10, 6), 2)]
+N 9 729
+A both 45 B t,a 4 4 combined 4
+counts [((10, 6, 10, 6), 4)]
+N 11 13860
+A both 602 B t,a 23 23 combined 23
+counts [((10, 6, 10, 6), 20), ((10, 12, 10, 12), 2), ((20, 12, 20, 12), 1)]
+N 13 265670
+A both 13502 B t,a 421 421 combined 421
+counts [((10, 6, 10, 6), 382), ((20, 6, 20, 6), 19), ((10, 12, 10, 12), 14), ((10, 30, 10, 30), 4), ((120, 6, 120, 6), 2)]

@@ -1,0 +1,11 @@
+shape sizes Counter({6: 36, 5: 36, 7: 21, 4: 17, 8: 7, 3: 2, 9: 1})
+minWrrs aaaBCbC,bbbCAcA,BCAcBccac shapes 120 angles 1678 nodes 396 vars 6646 rows 26513
+minWrrs 0 0.03 cost 2.0 cycles 777 add 777
+minWrrs 5 25.01 cost 2.0 cycles 4168 add 592
+minWrrs 9 80.02 cost 1.9918116684 cycles 5991 add 401
+shape sizes Counter({6: 32, 5: 28, 7: 27, 4: 21, 8: 12, 3: 7, 9: 2})
+minWrss aaaBCbC,ABCbAbbcb,BCAcBccac shapes 129 angles 2128 nodes 464 vars 8197 rows 35198
+minWrss 0 0.04 cost 2.0 cycles 944 add 944
+minWrss 5 57.5 cost 2.0 cycles 5022 add 689
+minWrss 10 170.3 cost 2.0 cycles 7464 add 444
+minWrss 11 396.2 cost 1.9551914603 cycles 7895 add 431

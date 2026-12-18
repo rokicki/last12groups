@@ -1,0 +1,15 @@
+F:=FreeGroup("x","y");; x:=F.1;;y:=F.2;;
+w:=y*x/y/x;; v:=(y*x)^2/y^2/x^2;;
+S:=x*y*x/y*x*y/x*y*x*y*x/y^2/x^2/y*x*y*x/y^2/x/y;;
+sh:=r->MappedWord(r,[x,y],[y,y^-1*x^-1]);;
+R:=[w^2,v^2,S,sh(S),sh(sh(S))];;
+Print(R,"\n");
+M:=F/R;;D:=DerivedSubgroup(M);;Print("index ",Index(M,D)," ",AbelianInvariants(D),"\n");
+T:=PresentationSubgroupRrs(M,D);;TzPrintStatus(T);
+TzOptions(T).printLevel:=1;;
+TzGoGo(T);;TzPrintStatus(T);
+H:=FpGroupPresentation(T);;L:=RelatorsOfFpGroup(H);;
+Print("generators ",Length(GeneratorsOfGroup(H))," length ",Collected(List(L,Length)),"\n");
+f:=OutputTextFile("m2d.txt",false);; SetPrintFormattingStatus(f,false);;
+for r in L do PrintTo(f,JoinStringsWithSeparator(List(LetterRepAssocWord(r),String)," "),"\n");od;CloseStream(f);
+QUIT;

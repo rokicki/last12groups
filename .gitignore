@@ -1,0 +1,24 @@
+.DS_Store
+__pycache__/
+*.py[cod]
+*.so
+*.dylib
+*.o
+*.pkl
+*.npy
+*.npz
+*.grp
+.lake/
+.venv/
+scratch/
+results/_*
+*.pyc
+lean/.lake/
+lean/lake-manifest.json
+data/*.tmp
+data/*.err
+
+# Editor swap and backup files
+*.swp
+*.swo
+*~

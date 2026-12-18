@@ -1,0 +1,5 @@
+5_c 0
+step 0 vars 125 coef 4 defects [1, 6, 7, 5, 7]
+step 1 vars 276 coef 4 defects [1, 0, 0, 0, 0]
+5_c 4
+step 0 vars 125 coef 4 defects [1, 6, 7, 5, 7]

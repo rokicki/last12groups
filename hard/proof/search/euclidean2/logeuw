@@ -1,0 +1,14 @@
+orig (1, (-1, 1, 1), 1, (1, 0, 5), 2, (1, 0, 5), 1, (1, 0, 1), 1, (-1, 1, 5), 1, (-1, 1, 1), 1, (1, 0, 5), 2, (1, 0, 5), 1, (1, 0, 5), 2, (2, -1, 2)) rpdprdpRdprdPrpdrpdprdpRdprdpRdpd 20
+2nd  (1, (-1, 1, 5), 1, (-1, 1, 5), 1, (1, 0, 1), 2, (1, 0, 1), 1, (1, 0, 1), 2, (1, 0, 1), 1, (1, 0, 1), 2, (1, 0, 1), 1, (-1, 1, 5), 1, (-1, 1, 5), 2, (-1, 1, 5), 1, (0, 0, 4)) rpdrpdrdPRdPrdPRdPrdPRdPrpdrpdRpdrP 24
+shorter 18 rpdprdpRdprdpRdprdpdpdRdPRPdrdpd 2
+shorter 16 rpdprdpRdPRdpdpdrpdpRPdRdpRdpd 18
+shorter 12 rpdprPdPRdPdPdrpdrPdRPdP 35
+6001 Counter({20: 3981, 18: 1710, 16: 271, 14: 36, 12: 3}) False
+(12, 12, 21) rpdprPdPRdPRpdrdprPdP
+(12, 14, 24) rpdprPdPRdPdPdrpdrPdRPdP
+(12, 14, 25) rpdprPdPRdPdPdrPdRpdrdPdP
+(14, 13, 24) rpdprPdPRdPRpdRPdrPdRPdP
+(14, 13, 26) rpdpRPdPdPrdPrpdRdPRPdrdpd
+(14, 13, 26) rpdrpdrdPrpdpdpRdpdpdRdPRP
+(14, 13, 26) rpdprPdPRdPRpdrdpdpdRpdRdP
+(14, 13, 28) rPdpdrPdrpdRdprpdrdPdPdrdpdp

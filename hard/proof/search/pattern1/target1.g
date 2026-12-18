@@ -1,0 +1,10 @@
+Read("../../../class1_quotient/Q.g");;
+G:=Group(a,b);;t:=(a*b)^-1;;u:=b^2*t;;
+D:=BaseOfGroup(G);; Print("base ",D,"\n");
+C:=Elements(Centralizer(G,t));; g:=RepresentativeAction(G,t,u);;
+f:=OutputTextFile("target1.py",false);;SetPrintFormattingStatus(f,false);;
+PrintTo(f,"base=",D,"\nplus=",List(C,c->List(D,i->i^(c*g))),"\ncent=",List(C,c->List(D,i->i^c)),"\n");
+PrintTo(f,"actions=",List([a,a^-1,b,b^-1],h->Concatenation([0],List([1..5892],i->i^h))),"\n");
+CloseStream(f);
+Print("orders ",List([a,b,t,u,t*u,t/u,a*b^2,a/b^2,a*b^3,a/b^3],Order),"\n");
+QUIT;

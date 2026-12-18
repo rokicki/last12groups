@@ -1,0 +1,11 @@
+*.txt text eol=lf
+*.md text eol=lf
+*.lean text eol=lf
+*.g text eol=lf
+*.py text eol=lf
+*.sh text eol=lf
+results/class12.txt linguist-generated
+data/pres12.txt linguist-generated
+lean/Class21/Table.lean linguist-generated
+lean/Class21/Distances.lean linguist-generated
+doc/class12-original.txt linguist-generated

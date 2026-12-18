@@ -1,0 +1,16 @@
+s-ends 5 shapes 12 angles 627 nodes 240 vars 2418 rows 20373
+s-ends 0 0.03 cost 2.0 cycles 282 add 282
+s-ends 5 4.26 cost 2.0 cycles 1576 add 217
+s-ends 10 14.13 cost 1.92 cycles 2380 add 173
+s-deg3 5 shapes 12 angles 725 nodes 196 vars 1269 rows 3140
+s-deg3 0 0.01 cost 2.0 cycles 332 add 332
+s-deg3 5 0.39 cost 2.0 cycles 1856 add 287
+s-deg3 10 1.75 cost 2.0 cycles 3097 add 239
+s-deg3 12 2.61 cost 1.9411764706 cycles 3517 add 192
+T-deg4 7 shapes 21 angles 1030 nodes 252 vars 2811 rows 12409
+T-deg4 0 0.02 cost 2.0 cycles 426 add 426
+T-deg4 5 4.36 cost 2.0 cycles 2418 add 374
+T-deg4 7 9.95 cost 1.9773691655 cycles 3023 add 277
+T-ends 7 shapes 21 angles 1129 nodes 328 vars 7753 rows 101920
+T-ends 0 0.12 cost 2.0 cycles 396 add 396
+T-ends 5 123.21 cost 1.9565217391 cycles 2141 add 279

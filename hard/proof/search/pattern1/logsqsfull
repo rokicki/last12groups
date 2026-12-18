@@ -1,0 +1,80 @@
+LP n 6393 f [2592000, 14400, 14400, 25920, 25920, 80, 144, 720, 720, 144, 4, 4] edges 12784 pairs None
+  2.67 lp 0.000 di 0.044 cost 2.0 rows 0 add Counter({'V': 467}) iter 0
+  2.76 lp 0.002 di 0.049 cost 2.0 rows 467 add Counter({'F': 485, 'V': 471}) iter 154
+  2.87 lp 0.006 di 0.056 cost 2.0 rows 1423 add Counter({'F': 672, 'V': 475}) iter 284
+  3.00 lp 0.038 di 0.061 cost 2.0 rows 2570 add Counter({'V': 472, 'F': 467}) iter 660
+  3.19 lp 0.077 di 0.068 cost 2.0 rows 3509 add Counter({'F': 823, 'V': 470}) iter 901
+  3.48 lp 0.178 di 0.075 cost 2.0 rows 4802 add Counter({'F': 733, 'V': 457}) iter 1332
+  3.90 lp 0.296 di 0.079 cost 2.0 rows 5992 add Counter({'F': 955, 'V': 456}) iter 1798
+  4.61 lp 0.591 di 0.081 cost 2.0 rows 7403 add Counter({'F': 1011, 'V': 442}) iter 2908
+  5.49 lp 0.752 di 0.087 cost 2.0 rows 8856 add Counter({'F': 796, 'V': 440}) iter 2982
+  6.63 lp 1.019 di 0.090 cost 2.0 rows 10092 add Counter({'F': 728, 'V': 442}) iter 3463
+  8.07 lp 1.306 di 0.092 cost 2.0 rows 11262 add Counter({'F': 817, 'V': 447}) iter 3827
+ 10.16 lp 1.954 di 0.099 cost 2.0 rows 12526 add Counter({'F': 745, 'V': 430}) iter 5081
+ 12.62 lp 2.322 di 0.101 cost 2.0 rows 13701 add Counter({'F': 825, 'V': 429}) iter 5281
+ 15.21 lp 2.449 di 0.104 cost 2.0 rows 14955 add Counter({'F': 1018, 'V': 433}) iter 5045
+ 18.68 lp 3.312 di 0.111 cost 2.0 rows 16406 add Counter({'F': 874, 'V': 428}) iter 6368
+ 22.98 lp 4.150 di 0.112 cost 2.0 rows 17708 add Counter({'F': 627, 'V': 414}) iter 7246
+ 28.05 lp 4.924 di 0.113 cost 2.0 rows 18749 add Counter({'F': 877, 'V': 411}) iter 8113
+ 34.08 lp 5.880 di 0.115 cost 2.0 rows 20037 add Counter({'F': 935, 'V': 417}) iter 9018
+ 40.06 lp 5.819 di 0.117 cost 2.0 rows 21389 add Counter({'F': 871, 'V': 408}) iter 8117
+ 47.11 lp 6.900 di 0.118 cost 2.0 rows 22668 add Counter({'F': 664, 'V': 404}) iter 9132
+ 55.21 lp 7.934 di 0.120 cost 2.0 rows 23736 add Counter({'F': 712, 'V': 398}) iter 10198
+ 64.03 lp 8.661 di 0.123 cost 2.0 rows 24846 add Counter({'F': 687, 'V': 394}) iter 10513
+ 73.12 lp 8.935 di 0.122 cost 2.0 rows 25927 add Counter({'F': 720, 'V': 400}) iter 10243
+ 84.49 lp 11.204 di 0.121 cost 2.0 rows 27047 add Counter({'F': 599, 'V': 406}) iter 12483
+ 94.98 lp 10.336 di 0.124 cost 2.0 rows 28052 add Counter({'F': 856, 'V': 383}) iter 11015
+106.83 lp 11.688 di 0.122 cost 2.0 rows 29291 add Counter({'F': 703, 'V': 387}) iter 12077
+121.19 lp 14.194 di 0.126 cost 2.0 rows 30381 add Counter({'F': 854, 'V': 376}) iter 14807
+134.79 lp 13.439 di 0.129 cost 2.0 rows 31611 add Counter({'F': 772, 'V': 385}) iter 13482
+149.44 lp 14.478 di 0.129 cost 2.0 rows 32768 add Counter({'F': 622, 'V': 378}) iter 13963
+166.30 lp 16.691 di 0.130 cost 2.0 rows 33768 add Counter({'F': 620, 'V': 376}) iter 15638
+181.38 lp 14.912 di 0.133 cost 2.0 rows 34764 add Counter({'F': 650, 'V': 385}) iter 13693
+199.73 lp 18.153 di 0.154 cost 2.0 rows 35799 add Counter({'F': 598, 'V': 360}) iter 16221
+218.66 lp 18.757 di 0.141 cost 2.0 rows 36757 add Counter({'F': 473, 'V': 332}) iter 16054
+238.91 lp 20.066 di 0.138 cost 2.0 rows 37562 add Counter({'F': 896, 'V': 359}) iter 17082
+260.93 lp 21.845 di 0.142 cost 2.0 rows 38817 add Counter({'F': 647, 'V': 362}) iter 17609
+286.44 lp 25.336 di 0.140 cost 2.0 rows 39826 add Counter({'F': 707, 'V': 291}) iter 20496
+312.37 lp 25.751 di 0.139 cost 2.0 rows 40824 add Counter({'F': 434, 'V': 299}) iter 20524
+339.21 lp 26.657 di 0.141 cost 2.0 rows 41557 add Counter({'F': 514, 'V': 330}) iter 20935
+364.50 lp 25.105 di 0.147 cost 2.0 rows 42401 add Counter({'F': 563, 'V': 295}) iter 19014
+397.60 lp 32.919 di 0.147 cost 2.0 rows 43259 add Counter({'F': 496, 'V': 325}) iter 24529
+425.25 lp 27.455 di 0.152 cost 2.0 rows 44080 add Counter({'F': 593, 'V': 276}) iter 19785
+455.07 lp 29.628 di 0.155 cost 2.0 rows 44949 add Counter({'F': 433, 'V': 269}) iter 21335
+484.75 lp 29.491 di 0.152 cost 2.0 rows 45651 add Counter({'F': 599, 'V': 254}) iter 20157
+513.54 lp 28.599 di 0.154 cost 2.0 rows 46504 add Counter({'F': 500, 'V': 246}) iter 19294
+548.21 lp 34.474 di 0.154 cost 2.0 rows 47250 add Counter({'F': 704, 'V': 287}) iter 23136
+582.06 lp 33.655 di 0.158 cost 2.0 rows 48241 add Counter({'F': 391, 'V': 252}) iter 21657
+611.57 lp 29.315 di 0.162 cost 2.0 rows 48884 add Counter({'F': 368, 'V': 288}) iter 18394
+643.19 lp 31.424 di 0.160 cost 2.0 rows 49540 add Counter({'F': 589, 'V': 286}) iter 20159
+675.88 lp 32.488 di 0.162 cost 2.0 rows 50415 add Counter({'F': 351, 'V': 239}) iter 19916
+711.39 lp 35.290 di 0.175 cost 2.0 rows 51005 add Counter({'F': 417, 'V': 256}) iter 20357
+748.12 lp 36.524 di 0.169 cost 2.0 rows 51678 add Counter({'F': 507, 'V': 253}) iter 20953
+784.13 lp 35.798 di 0.174 cost 2.0 rows 52438 add Counter({'F': 353, 'V': 222}) iter 20218
+818.90 lp 34.544 di 0.183 cost 2.0 rows 53013 add Counter({'F': 331, 'V': 223}) iter 19129
+858.40 lp 39.286 di 0.182 cost 2.0 rows 53567 add Counter({'F': 369, 'V': 236}) iter 20929
+898.47 lp 39.857 di 0.175 cost 2.0 rows 54172 add Counter({'F': 540, 'V': 348}) iter 20669
+938.88 lp 40.163 di 0.197 cost 2.0 rows 55060 add Counter({'F': 488, 'V': 311}) iter 20549
+979.82 lp 40.708 di 0.185 cost 2.0 rows 55859 add Counter({'F': 424, 'V': 221}) iter 20723
+1020.70 lp 40.656 di 0.187 cost 2.0 rows 56504 add Counter({'F': 473, 'V': 215}) iter 20317
+1057.97 lp 37.030 di 0.198 cost 2.0 rows 57192 add Counter({'F': 342, 'V': 214}) iter 18578
+1101.02 lp 42.821 di 0.192 cost 2.0 rows 57748 add Counter({'F': 390, 'V': 216}) iter 21450
+1142.67 lp 41.412 di 0.190 cost 2.0 rows 58354 add Counter({'F': 379, 'V': 304}) iter 20053
+1184.16 lp 41.240 di 0.205 cost 2.0 rows 59037 add Counter({'F': 307, 'V': 209}) iter 18828
+1228.59 lp 44.174 di 0.209 cost 2.0 rows 59553 add Counter({'F': 441, 'V': 257}) iter 19813
+1270.68 lp 41.843 di 0.207 cost 2.0 rows 60251 add Counter({'F': 371, 'V': 198}) iter 18378
+1315.62 lp 44.646 di 0.250 cost 2.0 rows 60820 add Counter({'F': 365, 'V': 197}) iter 18382
+1365.86 lp 49.925 di 0.257 cost 2.0 rows 61382 add Counter({'F': 325, 'V': 172}) iter 17986
+1455.57 lp 89.359 di 0.283 cost 2.0 rows 61879 add Counter({'F': 318, 'V': 209}) iter 31882
+1515.70 lp 59.754 di 0.309 cost 2.0 rows 62406 add Counter({'F': 389, 'V': 250}) iter 18884
+1582.56 lp 66.521 di 0.282 cost 2.0 rows 63045 add Counter({'F': 343, 'V': 203}) iter 18643
+1649.26 lp 66.357 di 0.281 cost 2.0 rows 63591 add Counter({'F': 322, 'V': 210}) iter 20920
+1703.94 lp 54.349 di 0.276 cost 2.0 rows 64123 add Counter({'F': 275, 'V': 195}) iter 17105
+1764.27 lp 60.016 di 0.270 cost 2.0 rows 64593 add Counter({'F': 349, 'V': 218}) iter 19388
+1835.85 lp 71.253 di 0.274 cost 2.0 rows 65160 add Counter({'F': 304, 'V': 232}) iter 23979
+1889.76 lp 53.575 di 0.277 cost 2.0 rows 65696 add Counter({'F': 319, 'V': 249}) iter 16925
+1964.45 lp 74.401 di 0.242 cost 2.0 rows 66264 add Counter({'F': 371, 'V': 275}) iter 24793
+2106.45 lp 141.756 di 0.197 cost 2.0 rows 66910 add Counter({'F': 865, 'V': 394}) iter 62906
+2250.06 lp 143.370 di 0.197 cost 2.0 rows 68169 add Counter({'F': 553, 'V': 392}) iter 59074
+2485.32 lp 235.017 di 0.196 cost 1.991803279 rows 69114 add Counter({'F': 1064, 'V': 414}) iter 103052
+failed 1.9918032786885242

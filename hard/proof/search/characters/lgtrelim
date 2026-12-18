@@ -1,0 +1,21 @@
+5_c 0
+step 0 vars 125 coef 4 defects [1, 6, 7, 5, 7]
+step 1 vars 132 coef 5 defects [1, 10, 7, 12, 36]
+step 2 vars 139 coef 5 defects [1, 10, 7, 12, 36]
+step 3 vars 139 coef 5 defects [1, 10, 7, 12, 36]
+step 4 vars 139 coef 5 defects [1, 10, 7, 12, 36]
+step 5 vars 139 coef 5 defects [1, 10, 7, 12, 36]
+5_c 4
+step 0 vars 125 coef 4 defects [1, 6, 7, 5, 7]
+step 1 vars 132 coef 5 defects [1, 10, 7, 12, 41]
+step 2 vars 132 coef 5 defects [1, 10, 7, 12, 41]
+step 3 vars 132 coef 5 defects [1, 10, 7, 12, 41]
+step 4 vars 132 coef 5 defects [1, 10, 7, 12, 41]
+step 5 vars 132 coef 5 defects [1, 10, 7, 12, 41]
+1_eg 0
+step 0 vars 84 coef 3 defects [1, 6, 6, 6, 6]
+step 1 vars 84 coef 3 defects [1, 6, 6, 6, 6]
+step 2 vars 84 coef 3 defects [1, 6, 6, 6, 6]
+step 3 vars 84 coef 3 defects [1, 6, 6, 6, 6]
+step 4 vars 84 coef 3 defects [1, 6, 6, 6, 6]
+step 5 vars 84 coef 3 defects [1, 6, 6, 6, 6]

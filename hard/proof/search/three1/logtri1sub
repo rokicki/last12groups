@@ -1,0 +1,7 @@
+B t generators 8424 fixed 18 reps 2808 known (array([6], dtype=int32), array([1], dtype=int32))
+index 7 known [19, 19, 19, 19, 19, 19]
+kept 252 Counter({13: 234, 11: 12, 9: 4, 7: 2}) Counter({6: 126, 5: 80, 4: 28, 7: 18})
+index 42 known [57, 57, 57, 57, 57, 57]
+kept 208 Counter({13: 194, 11: 8, 9: 4, 7: 2}) Counter({6: 106, 5: 64, 4: 20, 7: 18})
+index 70 known [152, 152, 152, 152, 152, 152]
+kept 196 Counter({13: 182, 11: 8, 9: 4, 7: 2}) Counter({6: 102, 5: 56, 4: 20, 7: 18})

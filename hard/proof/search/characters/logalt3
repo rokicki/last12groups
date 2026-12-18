@@ -1,0 +1,6 @@
+1_altQ 0 1009 145 0.03 14 0 10 J[1]=g-2 J[2]=c-d J[3]=b-f J[4]=a-e J[5]=f3-e2-3f+2 J[6]=ef2-df-ef+d-e J[7]=df2-d2-ef-d+2 J[8]
+1_altQ 0 0 145 0.22 14 0 10 J[1]=g-2 J[2]=c-d J[3]=b-f J[4]=a-e J[5]=f3-e2-3f+2 J[6]=ef2-df-ef+d-e J[7]=df2-d2-ef-d+2 J[8]
+1_altL 0 1009 169 0.19 14 0 10 J[1]=g-2 J[2]=c-d J[3]=b-f J[4]=a-e J[5]=f3-e2-3f+2 J[6]=ef2-df-ef+d-e J[7]=df2-d2-ef-d+2 J[8]
+timeout 1_altL 0 0
+1_altP 0 1009 169 0.12 14 0 10 J[1]=g-2 J[2]=c-d J[3]=b-f J[4]=a-e J[5]=f3-e2-3f+2 J[6]=ef2-df-ef+d-e J[7]=df2-d2-ef-d+2 J[8]
+1_altP 0 0 169 36.48 14 0 10 J[1]=g-2 J[2]=c-d J[3]=b-f J[4]=a-e J[5]=f3-e2-3f+2 J[6]=ef2-df-ef+d-e J[7]=df2-d2-ef-d+2 J[8]

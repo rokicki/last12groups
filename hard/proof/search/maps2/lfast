@@ -1,0 +1,64 @@
+start a5 k 4 size 60 invol 16 quick 17 prep 0.000159417
+seeds 52 part 0/1
+a5 k 4 visited 52 197 982 4845 6858 11717 after_quick 9 noncommuting_representatives 0 orbits 0 elapsed 0.00413425
+cuts 1=7751 3=2353 7=857 8=480 9=178 10=39 11=22 12=12 13=13 16=3
+start l7 k 4 size 168 invol 22 quick 17 prep 0.00026675
+seeds 64 part 0/1
+l7 k 4 visited 64 179 978 4891 9986 27467 after_quick 771 noncommuting_representatives 0 orbits 0 elapsed 0.0162892
+cuts 1=13391 3=5403 7=2993 8=2690 9=1760 10=173 11=20 12=2 13=7 16=257
+start a6 k 4 size 360 invol 46 quick 17 prep 0.000750458
+seeds 253 part 0/1
+a6 k 4 visited 253 1381 9901 70593 80189 125540 after_quick 780 noncommuting_representatives 0 orbits 0 elapsed 0.0330682
+cuts 1=91370 3=19160 7=6952 8=4220 9=2408 10=260 11=70 12=26 13=34 16=260
+start l8 k 4 size 504 invol 64 quick 17 prep 0.000774125
+seeds 456 part 0/1
+l8 k 4 visited 456 3593 32334 288725 356122 544585 after_quick 21 noncommuting_representatives 0 orbits 0 elapsed 0.111758
+cuts 1=457475 3=65071 7=13088 8=6893 9=1643 10=184 11=90 12=56 13=57 16=7
+start l11 k 4 size 660 invol 56 quick 17 prep 0.00184675
+seeds 259 part 0/1
+l11 k 4 visited 259 1151 8309 57523 75239 175046 after_quick 774 noncommuting_representatives 0 orbits 0 elapsed 0.0544695
+cuts 1=112740 3=29858 7=14004 8=7126 9=5552 10=1874 11=1556 12=522 13=782 16=258
+start l13 k 4 size 1092 invol 92 quick 17 prep 0.00281508
+seeds 682 part 0/1
+l13 k 4 visited 682 5039 46808 432931 415056 576827 after_quick 783 noncommuting_representatives 0 orbits 0 elapsed 0.155866
+cuts 1=461154 3=70612 7=23721 8=8966 9=6410 10=1953 11=1592 12=559 13=816 16=261
+start l17 k 4 size 2448 invol 154 quick 17 prep 0.0137093
+seeds 1443 part 0/1
+l17 k 4 visited 1443 13501 153159 1732053 1483909 1853614 after_quick 2322 noncommuting_representatives 0 orbits 0 elapsed 0.74835
+cuts 1=1550745 3=199111 7=63588 8=19670 9=12912 10=2195 11=619 12=837 13=841 16=774
+start a7 k 4 size 2520 invol 106 quick 17 prep 0.0122673
+seeds 463 part 0/1
+a7 k 4 visited 463 2089 21391 204733 225328 458007 after_quick 1158 noncommuting_representatives 0 orbits 0 elapsed 0.118387
+cuts 1=346063 3=67092 7=23005 8=11191 9=6120 10=1383 11=905 12=282 13=422 16=386
+start l19 k 4 size 3420 invol 172 quick 17 prep 0.021819
+seeds 1453 part 0/1
+l19 k 4 visited 1453 12083 131937 1423827 1203235 1925438 after_quick 1548 noncommuting_representatives 0 orbits 0 elapsed 1.08952
+cuts 1=1498761 3=260013 7=104126 8=28946 9=20402 10=3303 11=3137 12=2595 13=2091 16=516
+start l16 k 4 size 4080 invol 256 quick 17 prep 0.0353951
+seeds 3856 part 0/1
+l16 k 4 visited 3856 61457 1044766 17711013 19856682 26467865 after_quick 45 noncommuting_representatives 0 orbits 0 elapsed 23.4848
+cuts 1=24498423 3=1677065 7=185085 8=92580 9=13062 10=823 11=286 12=240 13=241 16=15
+start p3 k 4 size 5616 invol 118 quick 17 prep 0.0603752
+seeds 320 part 0/1
+p3 k 4 visited 320 941 12050 128637 216918 698179 after_quick 1221 noncommuting_representatives 0 orbits 0 elapsed 0.251295
+cuts 1=487975 3=119548 7=48909 8=21909 9=11234 10=3336 11=1967 12=716 13=923 16=441
+start s6048 k 4 size 6048 invol 64 quick 17 prep 0.0696179
+seeds 58 part 0/1
+s6048 k 4 visited 58 95 722 4111 6130 17555 after_quick 387 noncommuting_representatives 0 orbits 0 elapsed 0.0806166
+cuts 1=10099 3=3024 7=1551 8=1365 9=890 10=90 11=13 12=2 13=5 16=129
+start l23 k 4 size 6072 invol 254 quick 17 prep 0.0718533
+seeds 2644 part 0/1
+l23 k 4 visited 2644 27227 349706 4458571 3372032 4661091 after_quick 2831 noncommuting_representatives 0 orbits 0 elapsed 4.55485
+cuts 1=3794610 3=539558 7=214523 8=49394 9=42552 10=5897 11=4178 12=2617 13=3134 16=1797
+start l25 k 4 size 7800 invol 326 quick 17 prep 0.124265
+seeds 4345 part 0/1
+l25 k 4 visited 4345 57893 891365 13699881 10191411 10733262 after_quick 2840 noncommuting_representatives 0 orbits 0 elapsed 15.4494
+cuts 1=9479388 3=860328 7=272414 8=54720 9=45552 10=6068 11=4256 12=2690 13=3206 16=1800
+start s7920 k 4 size 7920 invol 166 quick 17 prep 0.125907
+seeds 578 part 0/1
+s7920 k 4 visited 578 2077 23654 227874 239305 620785 after_quick 1188 noncommuting_representatives 0 orbits 0 elapsed 0.420395
+cuts 1=466598 3=88038 7=33819 8=15834 9=8993 10=2664 11=1763 12=621 13=856 16=411
+start l27 k 4 size 9828 invol 352 quick 17 prep 0.20029
+seeds 4359 part 0/1
+l27 k 4 visited 4359 53559 792213 11659347 8173425 10017522 after_quick 2322 noncommuting_representatives 0 orbits 0 elapsed 14.4777
+cuts 1=8474934 3=1011018 7=384558 8=66486 9=53742 10=7326 11=6228 12=5454 13=4680 16=774

@@ -1,0 +1,47 @@
+shape sizes Counter({5: 2, 4: 1})
+minRAB aaBdE,aeDE,aaaBE shapes 3 angles 1180 nodes 256 vars 2060 rows 6497
+minRAB 0 0.01 cost 2.0 cycles 579 add 579
+minRAB 5 1.74 cost 2.0 cycles 3380 add 531
+minRAB 10 6.62 cost 2.0 cycles 5573 add 368
+minRAB 15 18.17 cost 1.9856932464 cycles 7033 add 256
+shape sizes Counter({4: 3, 3: 2, 5: 1, 2: 1})
+minRA aaBdE,aeDE shapes 7 angles 431 nodes 124 vars 787 rows 1800
+minRA 0 0.0 cost 2.0 cycles 259 add 259
+minRA 5 0.22 cost 2.0 cycles 1387 add 180
+minRA 8 0.59 cost 1.9805825243 cycles 1851 add 149
+shape sizes Counter({4: 3, 3: 3, 2: 1, 5: 1})
+minAB aeDE,aaaBE shapes 8 angles 580 nodes 144 vars 1034 rows 2691
+minAB 0 0.0 cost 2.0 cycles 298 add 298
+minAB 4 0.51 cost 1.9787234043 cycles 1370 add 242
+shape sizes Counter({4: 3, 3: 2, 2: 1, 5: 1})
+minSAr acEC,eeCaD shapes 7 angles 145 nodes 72 vars 258 rows 355
+minSAr 0 0.0 cost 2.0 cycles 66 add 66
+minSAr 5 0.02 cost 2.0 cycles 226 add 24
+minSAr 7 0.03 cost 1.9523809524 cycles 256 add 13
+shape sizes Counter({4: 4, 3: 2, 5: 1})
+minSAB acEC,aaaDC shapes 7 angles 239 nodes 96 vars 329 rows 342
+minSAB 0 0.0 cost 2.0 cycles 120 add 120
+minSAB 5 0.04 cost 2.0 cycles 536 add 57
+minSAB 6 0.05 cost 1.9183673469 cycles 580 add 44
+shape sizes Counter({4: 4, 3: 2, 5: 1})
+minSAb acEC,eeeCD shapes 7 angles 145 nodes 72 vars 268 rows 389
+minSAb 0 0.0 cost 2.0 cycles 88 add 88
+minSAb 5 0.02 cost 2.0 cycles 337 add 32
+minSAb 7 0.03 cost 1.9411764706 cycles 393 add 32
+shape sizes Counter({4: 6, 3: 3, 5: 2})
+minSRb aaDeC,eeeCD shapes 11 angles 232 nodes 96 vars 430 rows 719
+minSRb 0 0.0 cost 2.0 cycles 140 add 140
+minSRb 5 0.05 cost 2.0 cycles 690 add 65
+minSRb 10 0.12 cost 2.0 cycles 836 add 2
+minSRb 11 0.13 cost 2.0 cycles 836 add 0
+shape sizes Counter({4: 3, 3: 3, 5: 1})
+minYT adaEB,ace shapes 7 angles 321 nodes 100 vars 611 rows 1322
+minYT 0 0.0 cost 2.0 cycles 175 add 175
+minYT 5 0.09 cost 2.0 cycles 951 add 147
+minYT 8 0.28 cost 1.9313984169 cycles 1252 add 86
+shape sizes Counter({7: 15, 6: 10, 8: 7, 9: 1, 5: 1})
+minQ CABaCaaba shapes 34 angles 748 nodes 164 vars 2817 rows 13229
+minQ 0 0.01 cost 2.0 cycles 350 add 350
+minQ 5 5.5 cost 2.0 cycles 1834 add 243
+minQ 10 13.51 cost 2.0 cycles 2652 add 126
+minQ 15 17.72 cost 2.0 cycles 2768 add 0

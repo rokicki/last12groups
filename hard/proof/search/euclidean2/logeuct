@@ -1,0 +1,12 @@
+shorter 18 rpdprdpRdprdpRdprdpdpdRdPRPdrdpd 2
+shorter 16 rpdprdpRdPRdpdpdrpdpRPdRdpRdpd 7
+shorter 12 rpdprPdPRdPdPdrpdrPdRPdP 21
+euct-1m5 0 0.01 n 19 rows 89 cap 2.0 cuts 4 0 iters 7
+euct-1m5 1 0.01 n 19 rows 93 cap 2.0 cuts 0 0 iters 2
+euct0m5 0 0.06 n 686 rows 5110 cap 2.0 cuts 114 0 iters 337
+euct0m5 3 0.21 n 686 rows 5457 cap 1.5 cuts 74 0 iters 234
+euct1m5 0 0.07 n 684 rows 5114 cap 2.0 cuts 120 0 iters 381
+euct1m5 5 0.41 n 684 rows 5625 cap 2.0 cuts 123 0 iters 1077
+euct1m5 7 0.72 n 684 rows 5879 cap 1.9757575758 cuts 113 0 iters 1022
+euct2m5 0 0.06 n 675 rows 4861 cap 2.0 cuts 122 0 iters 349
+euct2m5 3 0.18 n 675 rows 5194 cap 1.8 cuts 99 0 iters 326

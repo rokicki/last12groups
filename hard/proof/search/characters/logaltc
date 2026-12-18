@@ -1,0 +1,18 @@
+1_altQ 0
+step 0 vars 105 coef 4 defects [1, 6, 7, 7, 7]
+step 1 vars 171 coef 4 defects [1, 6, 7, 7, 7]
+step 2 vars 185 coef 6 defects [1, 6, 7, 7, 7]
+step 3 vars 199 coef 10 defects [1, 6, 7, 7, 7]
+step 4 vars 199 coef 10 defects [1, 6, 7, 7, 7]
+1_altL 0
+step 0 vars 124 coef 4 defects [1, 6, 7, 7, 7]
+step 1 vars 124 coef 4 defects [1, 6, 7, 7, 7]
+step 2 vars 124 coef 4 defects [1, 6, 7, 7, 7]
+step 3 vars 124 coef 4 defects [1, 6, 7, 7, 7]
+step 4 vars 124 coef 4 defects [1, 6, 7, 7, 7]
+1_altP 0
+step 0 vars 121 coef 5 defects [1, 6, 7, 7, 7]
+step 1 vars 128 coef 5 defects [1, 6, 7, 7, 7]
+step 2 vars 128 coef 5 defects [1, 6, 7, 7, 7]
+step 3 vars 128 coef 5 defects [1, 6, 7, 7, 7]
+step 4 vars 128 coef 5 defects [1, 6, 7, 7, 7]

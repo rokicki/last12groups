@@ -1,0 +1,8 @@
+*.so
+*.pkl
+__pycache__/
+weight*.json
+
+rounded21.txt
+cost21.txt
+table21.txt

@@ -1,0 +1,20 @@
+shorter 18 rpdprdpRdprdpRdprdpdpdRdPRPdrdpd 2
+shorter 16 rpdprdpRdPRdpdpdrpdpRPdRdpRdpd 7
+shorter 12 rpdprPdPRdPdPdrpdrPdRPdP 21
+euo-1m3 0 0.0 n 14 rows 13 cap 2.0 cuts 8 0 iters 3
+euo-1m3 4 0.0 n 14 rows 36 cap 2.0 cuts 0 0 iters 2
+euo0m3 0 0.01 n 566 rows 1630 cap 2.0 cuts 151 0 iters 48
+euo0m3 5 0.05 n 566 rows 2403 cap 2.0 cuts 152 0 iters 132
+euo0m3 10 0.16 n 566 rows 3153 cap 2.0 cuts 144 0 iters 289
+euo0m3 15 0.39 n 566 rows 3845 cap 2.0 cuts 150 0 iters 400
+euo0m3 16 0.47 n 566 rows 3995 cap 1.9784946237 cuts 151 0 iters 742
+euo1m3 0 0.01 n 566 rows 1646 cap 2.0 cuts 147 0 iters 44
+euo1m3 5 0.04 n 566 rows 2424 cap 2.0 cuts 148 0 iters 142
+euo1m3 10 0.15 n 566 rows 3169 cap 2.0 cuts 145 0 iters 244
+euo1m3 15 0.33 n 566 rows 3854 cap 2.0 cuts 127 0 iters 399
+euo1m3 20 0.67 n 566 rows 4514 cap 1.8571428571 cuts 126 0 iters 628
+euo2m3 0 0.01 n 561 rows 1500 cap 2.0 cuts 148 0 iters 46
+euo2m3 5 0.05 n 561 rows 2300 cap 2.0 cuts 157 0 iters 174
+euo2m3 10 0.16 n 561 rows 3054 cap 2.0 cuts 137 0 iters 332
+euo2m3 15 0.34 n 561 rows 3741 cap 2.0 cuts 149 0 iters 535
+euo2m3 16 0.42 n 561 rows 3890 cap 1.995157385 cuts 139 0 iters 705

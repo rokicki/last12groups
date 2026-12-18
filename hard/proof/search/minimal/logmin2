@@ -1,0 +1,23 @@
+shape sizes Counter({4: 3, 3: 3, 5: 1})
+minYT_12 adaEB,ace shapes 7 angles 332 nodes 100 vars 620 rows 1390
+minYT_12 0 0.0 cost 2.0 cycles 164 add 164
+minYT_12 5 0.15 cost 2.0 cycles 885 add 121
+minYT_12 7 0.31 cost 1.9390243902 cycles 1099 add 100
+shape sizes Counter({5: 2, 4: 1})
+minRAB_223 aaBdE,aeDE,aaaBE shapes 3 angles 1104 nodes 248 vars 1869 rows 5573
+minRAB_223 0 0.01 cost 2.0 cycles 553 add 553
+minRAB_223 5 1.35 cost 2.0 cycles 3123 add 462
+minRAB_223 10 5.68 cost 2.0 cycles 4892 add 293
+minRAB_223 15 12.85 cost 1.9919447641 cycles 6096 add 201
+shape sizes Counter({5: 2, 4: 1})
+minRAB_423 aaBdE,aeDE,aaaBE shapes 3 angles 1107 nodes 248 vars 1934 rows 5866
+minRAB_423 0 0.01 cost 2.0 cycles 559 add 559
+minRAB_423 5 1.67 cost 2.0 cycles 3216 add 493
+minRAB_423 10 5.73 cost 2.0 cycles 5166 add 308
+minRAB_423 12 9.04 cost 1.9899497487 cycles 5716 add 262
+shape sizes Counter({4: 3, 5: 2})
+minRAB_322 aaBdE,aeDE,aaaBE shapes 5 angles 1225 nodes 260 vars 2180 rows 7006
+minRAB_322 0 0.01 cost 2.0 cycles 594 add 594
+minRAB_322 5 2.11 cost 2.0 cycles 3433 add 525
+minRAB_322 10 9.0 cost 2.0 cycles 5647 add 386
+minRAB_322 12 14.09 cost 1.994612069 cycles 6304 add 352

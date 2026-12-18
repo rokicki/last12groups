@@ -1,0 +1,72 @@
+100 cfcceD,dECddfE,eFDeCF,fcfDce shapes 76 angles 1098 nodes 332 vars 2993 rows 7798
+100 0 0.01 cost 2.0 cycles 616 add 616
+100 5 4.65 cost 2.0 cycles 3165 add 397
+100 8 10.22 cost 1.9874476987 cycles 4096 add 267
+300 bebFC,cfccefb,ebeCF,fcffbce shapes 72 angles 965 nodes 304 vars 2627 rows 6918
+300 0 0.01 cost 2.0 cycles 521 add 521
+300 5 3.57 cost 2.0 cycles 2606 add 325
+300 9 10.19 cost 1.9597857371 cycles 3397 add 164
+111 AEfAEAfb,BFaBFBE,ebeeaF,fAEffbA shapes 180 angles 2150 nodes 492 vars 8631 rows 29699
+111 0 0.03 cost 2.0 cycles 1020 add 1020
+111 5 36.78 cost 2.0 cycles 5508 add 788
+111 10 123.98 cost 2.0 cycles 8691 add 538
+111 12 213.77 cost 1.9953650468 cycles 9799 add 598
+322 FDCAFDFC,cfcAD,CAFDCACF,fcfDA shapes 176 angles 1613 nodes 416 vars 6581 rows 21716
+322 0 0.02 cost 2.0 cycles 736 add 736
+322 5 19.11 cost 2.0 cycles 4042 add 585
+322 10 62.49 cost 2.0 cycles 6283 add 400
+322 11 84.01 cost 1.9679072877 cycles 6602 add 319
+311 bebbdea,AEDBAEAD,ebeeabd,DBAEDBDA shapes 232 angles 3341 nodes 648 vars 13733 rows 52934
+311 0 0.06 cost 2.0 cycles 1368 add 1368
+311 5 136.36 cost 2.0 cycles 7823 add 1194
+311 10 519.38 cost 2.0 cycles 13012 add 957
+311 15 1042.99 cost 2.0 cycles 17313 add 829
+311 16 1385.3 cost 1.9599498906 cycles 18212 add 899
+102 cDBcceD,dECdBE,ebeCbd,DBcDBDce shapes 132 angles 1728 nodes 432 vars 6434 rows 21036
+102 0 0.02 cost 2.0 cycles 859 add 859
+102 5 20.34 cost 2.0 cycles 4730 add 679
+102 9 75.07 cost 1.9832785821 cycles 6953 add 533
+120 cfcAD,daddfac,CAFDCACF,fcfDA shapes 122 angles 1156 nodes 340 vars 3964 rows 11323
+120 0 0.02 cost 2.0 cycles 631 add 631
+120 5 6.7 cost 2.0 cycles 3321 add 430
+120 8 17.77 cost 1.993335977 cycles 4347 add 366
+112 AEDBAEAD,dadBE,ebeeabd,DBAEDBDA shapes 192 angles 2266 nodes 508 vars 10224 rows 36558
+112 0 0.05 cost 2.0 cycles 1041 add 1041
+112 5 47.25 cost 2.0 cycles 5690 add 815
+112 10 176.7 cost 2.0 cycles 9130 add 619
+112 12 271.91 cost 1.9805603012 cycles 10219 add 603
+121 cfcAfb,BFaBFBac,CAbCACF,fcffbA shapes 152 angles 1685 nodes 428 vars 5904 rows 18382
+121 0 0.02 cost 2.0 cycles 860 add 860
+121 5 16.98 cost 2.0 cycles 4698 add 667
+121 10 72.0 cost 1.9953976701 cycles 7204 add 506
+122 cDBcAD,dadBac,CAbCACbd,DBcDBDA shapes 116 angles 1723 nodes 432 vars 5721 rows 17713
+122 0 0.03 cost 2.0 cycles 869 add 869
+122 5 12.97 cost 2.0 cycles 4682 add 687
+122 10 61.26 cost 1.9884420271 cycles 7461 add 533
+101 cfccefb,BFECBFBE,ebeCF,fcffbce shapes 158 angles 1836 nodes 448 vars 6809 rows 22193
+101 0 0.02 cost 2.0 cycles 887 add 887
+101 5 21.46 cost 2.0 cycles 4909 add 716
+101 10 73.36 cost 2.0 cycles 7769 add 493
+101 11 109.39 cost 1.9959055905 cycles 8269 add 500
+110 AEfAEAD,daddfE,eFDeeaF,fAEfDA shapes 102 angles 1464 nodes 392 vars 4461 rows 12943
+110 0 0.02 cost 2.0 cycles 765 add 765
+110 5 10.35 cost 2.0 cycles 3849 add 487
+110 8 29.14 cost 1.9613671016 cycles 5035 add 384
+301 bebbdC,cDBcceD,ebeCbd,DBcDBDce shapes 134 angles 1841 nodes 452 vars 6048 rows 19391
+301 0 0.02 cost 2.0 cycles 876 add 876
+301 5 19.04 cost 2.0 cycles 4875 add 717
+301 10 62.62 cost 2.0 cycles 7736 add 499
+301 15 129.91 cost 1.9792664392 cycles 9848 add 495
+302 FDeFDFC,cfcceD,eFDeCF,fcfDce shapes 72 angles 1203 nodes 352 vars 3172 rows 8468
+302 0 0.01 cost 2.0 cycles 596 add 596
+302 5 4.61 cost 2.0 cycles 3116 add 419
+302 9 14.04 cost 1.98 cycles 4394 add 272
+312 FDeFDFea,AEfAEAD,eFDeeaF,fAEfDA shapes 154 angles 2312 nodes 516 vars 7915 rows 26350
+312 0 0.04 cost 2.0 cycles 999 add 999
+312 5 32.66 cost 2.0 cycles 5617 add 845
+312 10 107.98 cost 2.0 cycles 9187 add 612
+312 14 220.39 cost 1.9988854405 cycles 11384 add 636
+320 bCAbFC,cfcAfb,CAbCACF,fcffbA shapes 72 angles 1203 nodes 352 vars 3172 rows 8468
+320 0 0.01 cost 2.0 cycles 625 add 625
+320 5 5.0 cost 2.0 cycles 3272 add 433
+320 10 18.35 cost 1.9763878423 cycles 4983 add 315
