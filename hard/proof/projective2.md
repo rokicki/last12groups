@@ -28,7 +28,7 @@ Here $[U,V]=d^{-1}$ has square 1. Hence $U=V^3$. By the cyclic action of $p$ the
 
 Work over an algebraic closure. Take determinant-one lifts $X,Y$ of the images of $U,V$ and put
 $$r=\operatorname{tr}X,\quad s=\operatorname{tr}Y,\quad t=\operatorname{tr}(XY),\quad \delta=\operatorname{tr}(YX Y^{-1}X^{-1}).$$
-Suppose the image of $D$ is nontrivial. Both $d$ and $e$ must have nonidentity projective images, since either normally generates $D$. Their determinant-one lifts are nonscalar matrices whose squares are scalar, so both lifts have trace zero by Cayley–Hamilton. In particular $\delta=0$.
+Suppose the image of $D$ is nontrivial. Both $d$ and $e$ must have nonidentity projective images, since either normally generates $D$. Their determinant-one lifts are nonscalar matrices whose squares are scalar, so both lifts have trace zero by Cayley-Hamilton. In particular $\delta=0$.
 
 In characteristic two, $\delta=2$ implies a common eigenline. Indeed $YX-XY=(YX Y^{-1}X^{-1}-I)XY$ is singular. For $X$ diagonal with distinct eigenvalues, singularity forces an off-diagonal entry of $Y$ to vanish. For $X$ a nonscalar upper triangular Jordan block it forces the lower left entry of $Y$ to vanish. Scalar $X$ is immediate. A triangular group is solvable and cannot contain a nontrivial perfect image, a contradiction.
 

@@ -41,7 +41,7 @@ Suppose there is no common invariant line. Then $I,X,Y,XY$ are linearly independ
 Put $r=\operatorname{tr}X,\ s=\operatorname{tr}Y,\ t=\operatorname{tr}(XY)$. In this basis multiplication is polynomial in the three traces. The checker uses only
 $$X^2=rX-I,\quad Y^2=sY-I,\quad
 YX=(t-rs)I+sX+rY-XY,\quad XYX=tX+Y-sI.$$
-The first two are Cayley–Hamilton. For the third expand $XY+(XY)^{-1}=tI$. For the fourth multiply the same identity on the right by $X$. Right multiplication by an inverse uses $X^{-1}=rI-X$ or $Y^{-1}=sI-Y$.
+The first two are Cayley-Hamilton. For the third expand $XY+(XY)^{-1}=tI$. For the fourth multiply the same identity on the right by $X$. Right multiplication by an inverse uses $X^{-1}=rI-X$ or $Y^{-1}=sI-Y$.
 
 Rotate either identity word and split it as $LR$. The equality of $L$ and $R^{-1}$ gives four polynomial equations by linear independence. Write $P_{n,i,k,j}$ for coordinate $j$ of the difference, with word number $n$, rotation by $i$ places to the left, split after $k$ letters and basis index $j$. Word and basis numbering start at zero. A row
 $$n\quad i\quad k\quad j\quad a\quad b\quad c\quad h$$

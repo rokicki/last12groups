@@ -113,7 +113,7 @@ The theorem [Class12.infinite](../../lean/Class12/Model.lean) constructs three b
 
 ### How the Lean proof replaces the topological step
 
-The formal proof uses finite lists to establish exactly the Euler inequality needed in Sections 2–4. Here is the argument independently of the implementation.
+The formal proof uses finite lists to establish exactly the Euler inequality needed in Sections 2 through 4. Here is the argument independently of the implementation.
 
 1. Use pairs consisting of an offset modulo 24 and a positive word in the $e_i$, modulo insertion and deletion of the $R_i$. Acting by $b$ adds 4 to the offset, acting by $a$ adds 16, and acting by $c$ appends the current letter and adds 1. Two insertions at any cuts of a word can be performed in either order to give a common expansion. Induction then shows that equality in this quotient is equivalent to having a common expansion. The action satisfies $c^3acb=1$ by a single insertion. Since $a,b$ are bijections, this equality makes $c$ both injective and surjective. We may rotate the relation back to the census order.
 2. For a hypothetical equality $W=1$, give a different edge number to every letter of a common expansion of $W$ and the empty word. Undoing the insertions in the two ways partitions the edges into positive squares $P$ on one side, and negative squares $Q$ and the rim $B$ on the other. Read all rows in positive order. Any binary edge coloring $X$ of sum zero on each row admits a binary potential $V$ with $V(\text{next edge})=V(\text{edge})+X(\text{edge})$ on every row, with addition modulo two. Just use the prefix sums of $X$ in the common expansion. Deleting a row of sum zero preserves every surviving prefix value.

@@ -45,8 +45,8 @@ The delimiter is ` | ` with a space on either side of the vertical bar. There is
 | `AB` | Infinite abelianization |
 | `DS`, `LIS`, `LIS-D` | Infinite abelianization in a derived subgroup, low-index subgroup, or its derived subgroup |
 | `EQ` | Equivalent presentation |
-| `KBX` | Knuth–Bendix completion |
-| `GH`, `WT`, `SC` | Gilbert–Howie family, weight test, or small cancellation |
+| `KBX` | Knuth-Bendix completion |
+| `GH`, `WT`, `SC` | Gilbert-Howie family, weight test, or small cancellation |
 | `LEAN` | The corresponding theorem was checked in Lean |
 | `OPEN` | Finiteness is unresolved |
 

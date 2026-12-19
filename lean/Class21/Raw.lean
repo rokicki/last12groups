@@ -4,7 +4,7 @@ import Class12.Slots
 /-!
 Oriented darts before eliminating bigons. A dart is an occurrence
 of an incoming edge in the oriented boundary of a face. F goes to
-the next occurrence, H to the opposite one. H ∘ F turns at a vertex.
+the next occurrence, H to the opposite one. Applying F and then H turns at a vertex.
 -/
 namespace Class21
 open List

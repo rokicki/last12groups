@@ -11,7 +11,7 @@ There is one finite calculation in this proof. From the workspace root run
 python3 -B hard/proof/check21.py
 ```
 
-The [checker](check21.py) uses the Python standard library, the literal second relator and [a table of integers](weights21.txt). The unit is 8 and all table values lie between −3 and 12. All comparisons are exact. The LP that found the weights is unnecessary for verification. Section 6 proves that the census generator $b$ itself has infinite order.
+The [checker](check21.py) uses the Python standard library, the literal second relator and [a table of integers](weights21.txt). The unit is 8 and all table values lie between $-3$ and $12$. All comparisons are exact. The LP that found the weights is unnecessary for verification. Section 6 proves that the census generator $b$ itself has infinite order.
 
 ## 1. The four pentagons
 
@@ -43,9 +43,9 @@ Suppress degree-two vertices. The two possible runs overlap, so at most one is s
 
 | Tags in order | Incoming slots | Turns modulo 4 |
 |---|---|---|
-| 0, 1, 2, 3, 4 | 0, 1, 2, 3, 4 | 1, −1, 0, 0, 1 |
-| 5, 6, 7, 8 | 0, 1, 2, 34 | 1, −1, 0, 1 |
-| 9, 10, 11, 12 | 0, 1, 23, 4 | 1, −1, 0, 1 |
+| 0, 1, 2, 3, 4 | 0, 1, 2, 3, 4 | 1, $-1$, 0, 0, 1 |
+| 5, 6, 7, 8 | 0, 1, 2, 34 | 1, $-1$, 0, 1 |
+| 9, 10, 11, 12 | 0, 1, 23, 4 | 1, $-1$, 0, 1 |
 
 On an inverse face reverse the order and replace each tag $i$ by $\bar i=-1-i$. This refers to the same corner with opposite orientation. Its incoming arc is the reversed inverse of the former outgoing arc. Its turn changes sign. Write $N(i)$ and $P(i)$ for the next and previous tags on that oriented face.
 
@@ -120,7 +120,7 @@ They satisfy $a^4=abab a^{-1}b^{-3}=1$ and give $b^4=(1\,8)(2\,7)(3\,6)(4\,5)$. 
 
 The following proof from the no-sphere result avoids Hurewicz and the Euler characteristic of a covering space. It is the argument used in [Charges.lean](../../lean/Class21/Charges.lean).
 
-Give the lift of $R_0$ starting at the identity of $K$ charge 1 and all other lifts of all $R_s$ charge 0. A reversed face receives the negative charge. Every closed spherical diagram has total charge zero. Indeed a cancellable pair has opposite charges since it uses the same lifted face. Removing the pair preserves the total charge, and a nonempty reduced sphere was excluded in sections 2–5.
+Give the lift of $R_0$ starting at the identity of $K$ charge 1 and all other lifts of all $R_s$ charge 0. A reversed face receives the negative charge. Every closed spherical diagram has total charge zero. Indeed a cancellable pair has opposite charges since it uses the same lifted face. Removing the pair preserves the total charge, and a nonempty reduced sphere was excluded in sections 2 through 5.
 
 Choose a representative path from 1 to each $g\in K$. For each directed edge $e_i$ from $g$, compare the chosen path to $g$ extended by this edge with the chosen path to $ge_i$. Use the signed sum of charges in a derivation between these two paths as the edge value. This is independent of the derivation since two such derivations give a closed diagram. Inverse edges have opposite values and summing round any lifted pentagon gives its prescribed charge, up to the fixed choice of sign for derivations. In the Lean convention insertion of a positive pentagon when going from the empty word to the relator has positive charge, so traversing that pentagon and reducing it gives negative charge.
 

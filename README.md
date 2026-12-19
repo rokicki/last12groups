@@ -2,7 +2,7 @@
 
 **Three classes remain open.** Of 53,700 canonical presentations with total relator length 12, 33,031 present finite groups and 20,663 present infinite groups. Six presentations still have unknown status. Four of those describe the same group.
 
-[Full census](doc/census.md) · [Eight rows in the five classes](results/five.tsv) · [Lean proofs](lean/README.md) · [Research notes](hard/proof/README.md) · [Verification](doc/verification.md)
+[Full census](doc/census.md) | [Eight rows in the five classes](results/five.tsv) | [Lean proofs](lean/README.md) | [Research notes](hard/proof/README.md) | [Verification](doc/verification.md)
 
 ## The five classes
 

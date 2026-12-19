@@ -49,7 +49,7 @@ in that order. Each word trace is an integer polynomial in them. Inverses are re
 $$\operatorname{tr}(TUTV)=\operatorname{tr}(TU)\operatorname{tr}(TV)-\operatorname{tr}(U^{-1}V).$$
 This follows by multiplying $TV+(TV)^{-1}=\operatorname{tr}(TV)I$ by $TU$ and taking the trace. The only remaining ordering of three distinct letters up to rotation satisfies
 $$\operatorname{tr}(XZY)=rv+sw+tu-rst-h.$$
-Indeed $YZ+ZY=(v-st)I+tY+sZ$ by Cayley–Hamilton.
+Indeed $YZ+ZY=(v-st)I+tY+sZ$ by Cayley-Hamilton.
 
 Rotate a relator in every possible way and write each rotation as $LR$ with lengths differing by at most one. Then
 $$\operatorname{tr}(LW)-\epsilon_j\operatorname{tr}(R^{-1}W)=0,\qquad W\in\{I,X,Y,Z\}.$$

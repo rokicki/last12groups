@@ -80,7 +80,7 @@ This is possible by completing the six independent rows of their mod-3 coordinat
 The $m$ relator values in $L$ all lie in the central elementary abelian kernel $W\times C_3^{n-6}$ of $L\to P$. If they did not span that kernel, quotienting $L$ by their span would give a finite 3-group quotient of $K$ strictly larger than $P$. Therefore
 $$m\ge 21+n-6=n+15.$$
 
-If $D$ had a presentation on $d$ generators with $r\le d$ relations, Reidemeister–Schreier at index 13 would give $K$ a presentation on $13(d-1)+1$ generators with $13r$ relations. The excess would be at most 12, contradicting 15. The displayed presentation of $D$ on 11 generators and 12 relations now proves the exact deficiency.
+If $D$ had a presentation on $d$ generators with $r\le d$ relations, Reidemeister-Schreier at index 13 would give $K$ a presentation on $13(d-1)+1$ generators with $13r$ relations. The excess would be at most 12, contradicting 15. The displayed presentation of $D$ on 11 generators and 12 relations now proves the exact deficiency.
 
 Finally, in an extension $D\rtimes C_j$ a presentation over the splitting cyclic group with one free generator and one additional relator would give $D$ a balanced presentation. The $j$-sheeted cover has a single cyclic circuit to fill and collapse, leaving $j$ edges and $j$ ordinary faces. This excludes the proposed replacement for both $j=12$ and $j=6$. It is an obstruction to a method of proof. The order of $G$ remains open.
 

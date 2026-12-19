@@ -1,6 +1,6 @@
 import Class21.Word
 /-!
-The four pentagons in the kernel of a,b ↦ 1 mod 4. The insertions of the
+The four pentagons in the kernel of a,b |-> 1 mod 4. The insertions of the
 two orders of a cancelling pair make the letter actions invertible.
 -/
 

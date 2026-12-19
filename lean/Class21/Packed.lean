@@ -2,7 +2,7 @@ import Std
 /-!
 A simultaneous comparison of several potential inequalities.
 Each byte records one distance, using only its low five bits.
-The high bit of 128 + w + b - a tests a ≤ w+b. There is no carry.
+The high bit of 128 + w + b - a tests a <= w+b. There is no carry.
 This proof is independent of the number of columns in the certificate.
 -/
 namespace Class21.Packed

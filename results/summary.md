@@ -9,7 +9,7 @@ The six unresolved presentations leave $f(12)$ open. The bound below is attained
 
 A large quotient of an open case gives a lower bound on the order of that group if finite. It cannot be counted as a finite census verdict.
 
-[Full classification](class12.txt) · [Five classes](five.tsv) · [Census conventions](../doc/census.md) · [Lengths 1 through 11](https://github.com/rokicki/last11group/blob/main/results/summary.md)
+[Full classification](class12.txt) | [Five classes](five.tsv) | [Census conventions](../doc/census.md) | [Lengths 1 through 11](https://github.com/rokicki/last11group/blob/main/results/summary.md)
 
 ## How infiniteness was proved
 
@@ -17,7 +17,7 @@ A large quotient of an open case gives a lower bound on the order of that group 
 |---|---|
 | infinite abelianisation | 10205 |
 | derived subgroup has infinite abelianisation | 10099 |
-| Gilbert–Howie family | 4 |
+| Gilbert-Howie family | 4 |
 | Lean proofs for classes 12 and 21 | 2 |
 | subgroup of index 3 with infinite abelianisation | 10 |
 | subgroup of index 4 with infinite abelianisation | 10 |

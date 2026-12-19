@@ -101,7 +101,7 @@ def divide():
 def hexint(a):
     return '0x%x'%int.from_bytes(bytes(a),'little') if any(a) else '0'
 def gen(dir,dist,rank):
-    with (dir/'Table.lean').open('w') as out:
+    with (dir/'Table.lean').open('w',encoding='utf-8') as out:
         def wr(x=''):print(x,file=out)
         wr("""import Class21.Pay
 /-!
@@ -139,13 +139,13 @@ def weights : Prices where
   V := fun a l i b => byteAt a l i b % 16
   A := fun a l i b => (byteAt a l i b >>> 4) % 16
 
-theorem mem_tags : ∀ i, i ∈ tags := by decide +kernel
-theorem mem_left : ∀ l i, linked l i → l ∈ left i := by decide +kernel
-theorem mem_right : ∀ l i, linked l i → i ∈ right l := by decide +kernel
+theorem mem_tags : \u2200 i, i \u2208 tags := by decide +kernel
+theorem mem_left : \u2200 l i, linked l i \u2192 l \u2208 left i := by decide +kernel
+theorem mem_right : \u2200 l i, linked l i \u2192 i \u2208 right l := by decide +kernel
 
 end Cert
 end Class21""")
-    with (dir/'Distances.lean').open('w') as out:
+    with (dir/'Distances.lean').open('w',encoding='utf-8') as out:
         def wr(x=''):print(x,file=out)
         wr("""import Class21.Vertex
 /-!
@@ -156,7 +156,7 @@ gives a potential for a walk whose least rank is k.
 namespace Class21.Cert
 
 def datum (k d0 d1 d2 d3 : Nat) : RowData :=
-  ⟨k,fun s => [d0,d1,d2,d3][s.val]?.getD 0⟩
+  \u27e8k,fun s => [d0,d1,d2,d3][s.val]?.getD 0\u27e9
 def blank := datum 0 0 0 0 0""")
         for l in range(26):
             sub=[]

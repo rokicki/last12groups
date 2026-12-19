@@ -15,7 +15,7 @@ def red(w,cyc=False):
 def canon(w):
  w=red(w,True)
  return min((u[i:]+u[:i] for u in (w,inv(w)) for i in range(len(u))),default=())
-def out(w):return ''.join(('abcde' if i>0 else 'ABCDE')[abs(i)%10-1]+('²' if abs(i)//10==1 else '³' if abs(i)//10==2 else '') for i in w)
+def out(w):return ''.join(('abcde' if i>0 else 'ABCDE')[abs(i)%10-1]+('^2' if abs(i)//10==1 else '^3' if abs(i)//10==2 else '') for i in w)
 a,b,c,d=[(i+11,) for i in range(4)]
 def getrels(L):
  a,b,c,d=[red(p*2) for p in L]

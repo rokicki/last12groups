@@ -183,7 +183,7 @@ theorem encoding_unique {P Q : Rows} {B : Row} (r : Rotations P (B::Q))
   rw [c,val _ he,Bool.xor_right_inj,Bool.xor_left_inj] at g
   exact g
 
-/-- |V| - |E| + |F| ≥ 2, including the distinguished face in |F|. -/
+/-- |V| - |E| + |F| >= 2, including the distinguished face in |F|. -/
 theorem euler {P Q : Rows} {B : Row} (r : Rotations P (B::Q))
     (ex : Exact P (B::Q)) (ne : B ≠ []) :
     P.flatten.length+1 ≤ P.length + Q.length + r.Z.length := by

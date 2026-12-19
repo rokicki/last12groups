@@ -26,14 +26,14 @@ def render(lines):
         "A large quotient of an open case gives a lower bound on the order of that group if finite. "
         "It cannot be counted as a finite census verdict.",
         "",
-        "[Full classification](class12.txt) · [Five classes](five.tsv) · [Census conventions](../doc/census.md) · "
+        "[Full classification](class12.txt) | [Five classes](five.tsv) | [Census conventions](../doc/census.md) | "
         "[Lengths 1 through 11](https://github.com/rokicki/last11group/blob/main/results/summary.md)",
         "",
         "## How infiniteness was proved", "",
         "| proof | presentations |", "|---|---|",
     ]
     names = {"AB": "infinite abelianisation", "DS": "derived subgroup has infinite abelianisation",
-             "GH": "Gilbert–Howie family", "WT": "weight test", "SC": "small cancellation",
+             "GH": "Gilbert-Howie family", "WT": "weight test", "SC": "small cancellation",
              "LEAN": "Lean proofs for classes 12 and 21", "EQ": "equivalent presentation"}
     methods = Counter()
     for row in parsed:
