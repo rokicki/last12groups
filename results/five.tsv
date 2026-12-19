@@ -1,5 +1,5 @@
 line	class	presentation	two_generator_form	verdict	notes	lean_theorem
-2882	1	aaa ababbbaBB	AAA ABABBBAbb	UNKNOWN	hard/proof/class1.md	-
+2882	1	aaa ababbbaBB	AAA ABABBBAbb	INFINITE	hard/proof/infinite1.md	-
 2884	2	aaa ababbbbaB	AAA ABABBBBAb	UNKNOWN	hard/proof/class2.md	-
 2895	5	aaa abaBBaBBB	AAA ABAbbAbbb	UNKNOWN	hard/proof/class5.md	-
 3758	21	aaaa ababABBB	AAAA ABABabbb	INFINITE	hard/proof/class21.md	Class21.Census.infinite

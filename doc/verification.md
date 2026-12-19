@@ -10,9 +10,9 @@ python3 -B src/verify.py
 lean/verify.sh
 ~~~
 
-The first command checks the hashes of the original files, the correspondence of all 53,700 rows, both totals and the two-row change. It also verifies the [hard-case list](../hard/hard.txt), the [index](../results/five.tsv) and the [results summary](../results/summary.md). To regenerate those four outputs, including the full current ledger, use `python3 -B src/ledger.py --write`.
+The first command checks the hashes of the original files, the correspondence of all 53,700 rows, both totals and the three-row change. It also verifies the [hard-case list](../hard/hard.txt), the [index](../results/five.tsv) and the [results summary](../results/summary.md). To regenerate those four outputs, including the full current ledger, use `python3 -B src/ledger.py --write`.
 
-The second command includes the first. It runs the standard-library Python checks, including the exact weight certificates, the class 5 substitutions and the class 2 closing relation. Leave Python assertions enabled. These programs check specified finite parts of the arguments. The surrounding mathematical arguments are in [hard/proof](../hard/proof/README.md).
+The second command includes the first. It runs the standard-library Python checks, including the [class 1 integer certificate](../hard/proof/search/crown1/README.md), the exact weight certificates, the class 5 substitutions and the class 2 closing relation. Leave Python assertions enabled. These programs check specified finite parts of the arguments. The surrounding mathematical arguments are in [hard/proof](../hard/proof/README.md).
 
 The third command builds the two formal proofs using Lean 4.36.0 and its standard library. From `lean/` use `lake clean && lake build` for a fresh build. See [the Lean guide](../lean/README.md) for the theorem statements and five axiom reports.
 
@@ -66,4 +66,4 @@ By default this uses the saved enumeration. Add `--enumerate` to regenerate it a
 
 The driver saves the three intermediate files as `p1.txt`, `p2.txt` and `p3.txt` under `results/_replay/`. It applies [hard/hard.txt](../hard/hard.txt) only to remaining undecided rows and writes `class12-replayed.txt` there. Use `--work PATH` for another directory and `--from-passes` to check an existing set of three pass files without rerunning GAP. The comparison reports differences in metadata separately because structure descriptions or subgroup choices can vary with GAP versions.
 
-The 65 follow-up rows are inputs to this replay. The [historical report](hard12.md) explains the earlier resolutions and identifies which evidence came from the original working files. The [two Lean proofs](../lean/README.md) establish the later changes independently of GAP.
+The 65 follow-up rows are inputs to this replay. The [historical report](hard12.md) explains the earlier resolutions and identifies which evidence came from the original working files. The [curvature proof for class 1](../hard/proof/infinite1.md) and the [two Lean proofs](../lean/README.md) establish the three later changes independently of GAP.

@@ -76,6 +76,7 @@ def main():
     if not __debug__ or os.environ.get("PYTHONOPTIMIZE"):
         raise SystemExit("Enable Python assertions for the certificate checks.")
     run(*PY, "src/ledger.py")
+    run(*PY, "hard/proof/search/crown1/verify.py")
     run(*PY, "hard/proof/search/pattern1/check_obstruction.py")
     for path in sorted(RESULTS.glob("check*.py")):
         if path.name == "check3common.py" and not args.sympy:

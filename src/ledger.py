@@ -23,8 +23,9 @@ FIVE = {
     34884: (5, "aaa abbc aBCbC"),
     34888: (5, "aaa abbc aBCCb"),
 }
-# In each case the Lean theorem applies directly to the indicated census entry.
+# A dash in the theorem column indicates that the proof is not formalized in Lean.
 RESOLVED = {
+    2882: ("-", "hard/proof/infinite1.md"),
     3758: ("Class21.Census.infinite", "lean/Class21/Presentation.lean"),
     27477: ("Class12.Census.infinite", "lean/Class12/Presentation.lean"),
 }
@@ -69,14 +70,19 @@ def generate():
             if i in RESOLVED:
                 theorem, src = RESOLVED[i]
                 require((ROOT / src).is_file(), f"missing {src}")
-                require(theorem == f"Class{number}.Census.infinite", f"wrong theorem on line {i}")
-                verdict, method = "INFINITE", f"LEAN [class {number}]"
+                if theorem == "-":
+                    notes = src
+                    method = f"CURV [class {number}]"
+                else:
+                    require(theorem == f"Class{number}.Census.infinite", f"wrong theorem on line {i}")
+                    method = f"LEAN [class {number}]"
+                verdict = "INFINITE"
                 row = SEP.join((word, verdict, order, gid, structure, method))
             table.append("\t".join([str(i), str(number), word, classes[number - 1], verdict, notes, theorem]))
         after[verdict] += 1
         ledger.append(row)
     require(before == {"FINITE": 33031, "INFINITE": 20661, "UNKNOWN": 8}, "unexpected base totals")
-    require(after == {"FINITE": 33031, "INFINITE": 20663, "UNKNOWN": 6}, "unexpected current totals")
+    require(after == {"FINITE": 33031, "INFINITE": 20664, "UNKNOWN": 5}, "unexpected current totals")
     require({i for i, (old, new) in enumerate(zip(base, ledger), 1) if old != new} == set(RESOLVED),
             "changed unexpected rows")
     direct = {"AB", "TC", "DS", "LIS"}
@@ -104,7 +110,9 @@ def main():
     pending = {number for i, (number, _) in FIVE.items() if i not in RESOLVED}
     print(f"53,700 rows, {counts['FINITE']:,} finite, {counts['INFINITE']:,} infinite, "
           f"{counts['UNKNOWN']} open in classes {sorted(pending)}")
-    for line, (name, _) in RESOLVED.items():
+    for line, (name, src) in RESOLVED.items():
+        if name == "-":
+            name = src
         print(f"  {line:5}  {FIVE[line][1]:16}  {name}")
 
 

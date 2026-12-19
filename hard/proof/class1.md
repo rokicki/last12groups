@@ -4,7 +4,7 @@ Use the census presentation
 $$
  \Gamma=\langle a,b\mid a^3,\; a b a b^3 a b^{-2}\rangle.
 $$
-Let $N$ be the kernel of the supplied [permutation quotient](../class1_quotient/Q.g) of order 2,294,218,080. The aim here is to investigate further abelian layers. The order of $\Gamma$ is open.
+Let $N$ be the kernel of the supplied [permutation quotient](../class1_quotient/Q.g) of order 2,294,218,080. The [curvature argument](infinite1.md) proves that $b$ has infinite order, so $N$ is infinite. Here we investigate further abelian layers.
 
 ## A second two-generator presentation
 
@@ -70,7 +70,7 @@ All other entries are zero. There are 70 such orbits. The diagonal action of $V$
 
 ## Result and notation for the kernels
 
-**The kernel $N$ of the full quotient is perfect.** In particular an extension of this quotient with solvable kernel that is itself a quotient of $\Gamma$ over the given map adds nothing. A nontrivial perfect kernel remains possible.
+**The kernel $N$ of the full quotient is perfect.** In particular an extension of this quotient with solvable kernel that is itself a quotient of $\Gamma$ over the given map adds nothing.
 
 Write $U=A/V=C_{19}$ and $H=J'$. Define the following subgroups using the projections of $J$.
 

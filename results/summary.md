@@ -1,11 +1,11 @@
 # Results
 
 Let $f(n)$ be the largest order of a finite group with a presentation of total relator length $n$.
-The six unresolved presentations leave $f(12)$ open. The bound below is attained by three rows known to be finite.
+Five presentations in two classes leave $f(12)$ open. The bound below is attained by three rows known to be finite.
 
 | n | presentations | finite | infinite | unresolved | lower bound for f(n) | attained by |
 |---|---|---|---|---|---|---|
-| 12 | 53700 | 33031 | 20663 | 6 | 30020760 | `aaa,abaBABaBB, aaa,ababAbbaB, aaa,ababbAbaB` |
+| 12 | 53700 | 33031 | 20664 | 5 | 30020760 | `aaa,abaBABaBB, aaa,ababAbbaB, aaa,ababbAbaB` |
 
 A large quotient of an open case gives a lower bound on the order of that group if finite. It cannot be counted as a finite census verdict.
 
@@ -16,6 +16,7 @@ A large quotient of an open case gives a lower bound on the order of that group 
 | proof | presentations |
 |---|---|
 | infinite abelianisation | 10205 |
+| [Curvature proof for class 1](../hard/proof/infinite1.md) | 1 |
 | derived subgroup has infinite abelianisation | 10099 |
 | Gilbert-Howie family | 4 |
 | Lean proofs for classes 12 and 21 | 2 |

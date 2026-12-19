@@ -1,14 +1,14 @@
 # The 65 hard cases
 
-After three passes of the census classifier, 65 of 53,700 length-12 presentations were undecided. [hard.txt](hard.txt) gives one row for each of those 65 in the same format and order as [the full ledger](../results/class12.txt). Sixteen were subsequently proved finite and 43 infinite. Six remain open.
+After three passes of the census classifier, 65 of 53,700 length-12 presentations were undecided. [hard.txt](hard.txt) gives one row for each of those 65 in the same format and order as [the full ledger](../results/class12.txt). Sixteen were subsequently proved finite and 44 infinite. Five remain open.
 
-The [historical report](../doc/hard12.md) lists the original reductions, 30 numbered classes, and decisions reached before the two Lean proofs. The two-generator forms in [left.txt](left.txt) use capitals for inverse letters. The line number is the class number. The older [open.txt](open.txt) is an intermediate list of 17 candidates. For the current status use the [eight-row index](../results/five.tsv).
+The [historical report](../doc/hard12.md) lists the original reductions, 30 numbered classes, and decisions reached before the proofs for classes 1, 12 and 21. The two-generator forms in [left.txt](left.txt) use capitals for inverse letters. The line number is the class number. The older [open.txt](open.txt) is an intermediate list of 17 candidates. For the current status use the [eight-row index](../results/five.tsv).
 
 ## The last five classes
 
 | Class | Two-generator form from left.txt | Status | Main references |
 |---:|---|---|---|
-| 1 | `AAA ABABBBAbb` | Open | [Large quotient and perfect kernel](proof/class1.md) |
+| 1 | `AAA ABABBBAbb` | Infinite | [Curvature proof](proof/infinite1.md), [integer certificate](proof/search/crown1/README.md), [large quotient and perfect kernel](proof/class1.md) |
 | 2 | `AAA ABABBBBAb` | Open | [Shift kernel and index-four subgroup](proof/class2.md) |
 | 5 | `AAA ABAbbAbbb` | Open | [Torsion and deficiency](proof/class5.md), [equivalent rows](../doc/census.md#class-5) |
 | 12 | `AAA ABBBBABBBaB` | Infinite | [Infinite-order witnesses](proof/class12proof.md), [Lean](../lean/Class12/Presentation.lean) |

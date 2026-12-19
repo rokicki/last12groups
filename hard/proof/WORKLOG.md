@@ -1,6 +1,6 @@
 # Research log
 
-This is a summary of methods, outcomes and failed approaches. Each linked argument specifies what is proved. Search programs are preserved separately from the final checks. The [earlier status page](../status12.html) predates the two infinitude proofs.
+This is a summary of methods, outcomes and failed approaches. Each linked argument specifies what is proved. Search programs are preserved separately from the final checks. The [earlier status page](../status12.html) predates the infinitude proofs below.
 
 ## 18 December 2026
 
@@ -37,3 +37,15 @@ The maximal 3-quotient and its central cover give a deficiency obstruction. A [f
 [Trace computations](search/characters/README.md) led to restrictions on projective representations in dimension two for [class 1](projective1.md), [class 2](projective2.md) and [class 5](projective5.md). In dimension three one [matrix argument](projective3.md) works for classes 1 and 5. [Class 2](projective3class2.md) uses the common commutator.
 
 A fresh enumeration with 16 PyPy workers and eight slices reproduced all 53,700 canonical presentations byte for byte. Both formal proofs built with only the expected three Lean axioms. The exact checkers, the four GAP checks, and the two larger determinant calculations passed. See [verification instructions](../../doc/verification.md).
+
+## 19 December 2026
+
+### Class 1 is infinite
+
+Astra found a [curvature proof](infinite1.md) for row 2882. In the shift kernel with relations $xy^3=z^2$ and its cyclic shifts, a relation between powers of two generators would give a triangulated sphere with at most two exceptional vertices. Two small actions force each exceptional degree to be at least 92.
+
+Paying each vertex of degree four separately ran into configurations with three such vertices around a triangle. Charging the surrounding 16 faces together, and also allowing a 15-face configuration with one higher degree at the center, resolved this obstruction. Three explicit disk replacements exclude the remaining local patterns needed for the calculation.
+
+The [independent checker](search/crown1/README.md) rebuilds the allowed configurations, checks the replacements, and verifies the integer inequalities, including the bound for arbitrarily large degrees. It uses only standard Python and the final table. The passage to a sphere, the geometry of the two patches and the Euler count are given in the written proof.
+
+The same argument proves that the cyclic subgroups of the three generators intersect pairwise trivially. The [embedding](sheets.md) gives the corresponding result for $F^{1/5}(3)$.

@@ -2879,7 +2879,7 @@ aaa ababbAbaB | FINITE | 30020760 | ? | ? | TC
 aaa ababbAbAB | FINITE | 59049 | ? | (C3 . ((C3 x C3) . ((C3 x C3 x C3) . (C3 x C3 x C3)) = (C9 x C9 x C3) . (C3 x C3 x C3)) = (C3 x (C27 : C9)) . (C3 x C3 x C3)) : C3 | TC
 aaa ababbAbbb | FINITE | 666 | 666,8 | C2 x (C37 : C9) | TC
 aaa ababbABBB | INFINITE | - | - | - | AB
-aaa ababbbaBB | UNKNOWN | - | - | - | OPEN [class 1]
+aaa ababbbaBB | INFINITE | - | - | - | CURV [class 1]
 aaa ababbbABB | INFINITE | - | - | - | LIS-D 6 [class 4]
 aaa ababbbbaB | UNKNOWN | - | - | - | OPEN [class 2]
 aaa ababbbbAB | INFINITE | - | - | - | LIS-D 21 [class 3]

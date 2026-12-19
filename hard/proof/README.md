@@ -1,10 +1,12 @@
 # Research guide for the last five classes
 
-The [eight census rows](../../results/five.tsv) split into three unresolved and two infinite classes. Throughout, uppercase letters are inverses. A quotient order is a lower bound for the order of a group if that group is finite.
+The [eight census rows](../../results/five.tsv) split into two unresolved and three infinite classes. Throughout, uppercase letters are inverses. A quotient order is a lower bound for the order of a group if that group is finite.
 
 ## Class 1
 
-Start with [the large quotient](class1.md). The kernel of the map onto the group of order 2,294,218,080 is perfect. The argument uses Fox matrices and exact determinant tests. The [reproduction guide](search/tensor1/README.md) includes the smaller-kernel check and describes the inputs to each stage.
+Start with the [proof that $b$ has infinite order](infinite1.md). The [integer certificate](search/crown1/README.md) verifies the local inequalities on a triangulated sphere. The [four-sheet embedding](sheets.md) transfers the conclusion to the fractional Fibonacci group $F^{1/5}(3)$.
+
+The kernel of the map onto [the quotient of order 2,294,218,080](class1.md) is therefore infinite. The proof of its perfectness uses Fox matrices and exact determinant tests. The [reproduction guide](search/tensor1/README.md) includes the smaller-kernel check and describes the inputs to each stage.
 
 The derived group $J$ also has a balanced presentation on three generators with the three cyclic shifts of $E^3=G F^{-1}G F$. See the [six-generator search](search/cyclic1/README.md), [three-generator search](search/three1/README.md), [local weight obstruction](search/pattern1/README.md) and [experiments with minimal diagrams](search/minimal/README.md).
 
