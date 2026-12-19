@@ -7,7 +7,7 @@ The total length is $3+3+6=12$. Row numbers are one-based and agree across the t
 | File | Contents |
 |---|---|
 | [pres12.txt](../data/pres12.txt) | All 53,700 canonical presentations in census order |
-| [class12.txt](../results/class12.txt) | Current six-column ledger, including the curvature proof and the two Lean results |
+| [class12.txt](../results/class12.txt) | Current six-column ledger, including both curvature proofs and the two Lean results |
 | [class12-original.txt](class12-original.txt) | Original six-column ledger with the eight previously undecided rows |
 | [five.tsv](../results/five.tsv) | All eight rows with stable class numbers, two-generator forms, current verdicts, research notes and theorem names |
 
@@ -15,7 +15,7 @@ The total length is $3+3+6=12$. Row numbers are one-based and agree across the t
 |---|---:|---:|---:|
 | Three standard passes | 33,015 | 20,620 | 65 |
 | Historical ledger | 33,031 | 20,661 | 8 |
-| Current ledger | 33,031 | 20,664 | 5 |
+| Current ledger | 33,031 | 20,668 | 1 |
 
 The three standard passes and the subsequent treatment of the 65 cases are described in the [historical report](hard12.md). See the [verification guide](verification.md) to reproduce the enumeration or to verify the current ledger against its archived inputs.
 
@@ -47,7 +47,7 @@ The delimiter is ` | ` with a space on either side of the vertical bar. There is
 | `EQ` | Equivalent presentation |
 | `KBX` | Knuth-Bendix completion |
 | `GH`, `WT`, `SC` | Gilbert-Howie family, weight test, or small cancellation |
-| `CURV` | [Curvature proof with an integer certificate](../hard/proof/infinite1.md) |
+| `CURV` | Curvature argument with an integer certificate for [class 1](../hard/proof/infinite1.md) or [class 5](../hard/proof/infinite5.md) |
 | `LEAN` | The corresponding theorem was checked in Lean |
 | `OPEN` | Finiteness is unresolved |
 
@@ -57,12 +57,12 @@ The delimiter is ` | ` with a space on either side of the vertical bar. There is
 |---:|---:|---|---|
 | 2882 | [1](../hard/proof/infinite1.md) | `aaa ababbbaBB` | Infinite |
 | 2884 | [2](../hard/proof/class2.md) | `aaa ababbbbaB` | Open |
-| 2895 | [5](../hard/proof/class5.md) | `aaa abaBBaBBB` | Open |
+| 2895 | [5](../hard/proof/infinite5.md) | `aaa abaBBaBBB` | Infinite |
 | 3758 | [21](../hard/proof/class21.md) | `aaaa ababABBB` | Infinite |
 | 27477 | [12](../hard/proof/class12proof.md) | `aaa abb acbccc` | Infinite |
-| 27490 | [5](../hard/proof/class5.md) | `aaa abb acBCCC` | Open |
-| 34884 | [5](../hard/proof/class5.md) | `aaa abbc aBCbC` | Open |
-| 34888 | [5](../hard/proof/class5.md) | `aaa abbc aBCCb` | Open |
+| 27490 | [5](../hard/proof/infinite5.md) | `aaa abb acBCCC` | Infinite |
+| 34884 | [5](../hard/proof/infinite5.md) | `aaa abbc aBCbC` | Infinite |
+| 34888 | [5](../hard/proof/infinite5.md) | `aaa abbc aBCCb` | Infinite |
 
 ### Class 5
 

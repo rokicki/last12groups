@@ -82,7 +82,7 @@ $$m\ge 21+n-6=n+15.$$
 
 If $D$ had a presentation on $d$ generators with $r\le d$ relations, Reidemeister-Schreier at index 13 would give $K$ a presentation on $13(d-1)+1$ generators with $13r$ relations. The excess would be at most 12, contradicting 15. The displayed presentation of $D$ on 11 generators and 12 relations now proves the exact deficiency.
 
-Finally, in an extension $D\rtimes C_j$ a presentation over the splitting cyclic group with one free generator and one additional relator would give $D$ a balanced presentation. The $j$-sheeted cover has a single cyclic circuit to fill and collapse, leaving $j$ edges and $j$ ordinary faces. This excludes the proposed replacement for both $j=12$ and $j=6$. It is an obstruction to a method of proof. The order of $G$ remains open.
+Finally, in an extension $D\rtimes C_j$ a presentation over the splitting cyclic group with one free generator and one additional relator would give $D$ a balanced presentation. The $j$-sheeted cover has a single cyclic circuit to fill and collapse, leaving $j$ edges and $j$ ordinary faces. This excludes the proposed replacement for both $j=12$ and $j=6$. It is an obstruction to a method of proof. The [curvature proof](infinite5.md) now shows that $G$ is infinite.
 
 ## A smaller presentation and a deeper subgroup
 

@@ -28,7 +28,7 @@ The [direct image search](search/maps2/README.md) tests maps of the kernel even 
 
 ### Class 5
 
-A search for short roots led to a five-face certificate for a word of order 12. Simplification produced the [short hand proof](class5.md) for $cb^{-1}$ in row 27490. Tests using the larger cyclic subgroup are recorded in [root12](search/root12/README.md). The order of the full group remains open.
+A search for short roots led to a five-face certificate for a word of order 12. Simplification produced the [short hand proof](class5.md) for $cb^{-1}$ in row 27490. Tests using the larger cyclic subgroup are recorded in [root12](search/root12/README.md). At this stage the order of the full group was open.
 
 The maximal 3-quotient and its central cover give a deficiency obstruction. A [free-by-cyclic presentation](fiber5.md) gives a smaller subgroup presentation and the class-two quotient at index 82,904,796. The calculation combines the 3-tower with [2,080 determinant checks](search/fiber5/README.md) over the other primes. The abelianization at this index is $C_3^{60}$.
 
@@ -49,3 +49,11 @@ Paying each vertex of degree four separately ran into configurations with three 
 The [independent checker](search/crown1/README.md) rebuilds the allowed configurations, checks the replacements, and verifies the integer inequalities, including the bound for arbitrarily large degrees. It uses only standard Python and the final table. The passage to a sphere, the geometry of the two patches and the Euler count are given in the written proof.
 
 The same argument proves that the cyclic subgroups of the three generators intersect pairwise trivially. The [embedding](sheets.md) gives the corresponding result for $F^{1/5}(3)$.
+
+### Class 5 is infinite
+
+Astra proved [infinitude](infinite5.md) of the four presentations in rows 2895, 27490, 34884 and 34888. In the kernel of the three-cycle shift, with defining equations $x^2 y^3=z$ and its rotations, the three generators have infinite order and their cyclic subgroups have pairwise trivial intersection.
+
+The class 1 argument suggested looking at the whole family of cyclic equations. In class 5 a small affine image permits minimization with nonzero totals and no protected edge. It also separates all 24 vertices of a particular 44-face sphere. Matching a tree of 23 faces gives a reduction even if the matched region has holes.
+
+A numerical search suggested prices for edges, triangles and adjacent pairs of triangles. An independent implementation caught an error in pairing repeated internal edge codes. Pairing by position and solving again fixed 42 violations. The [verifier](search/crown5/README.md) checks the final prices entirely in integers, including local changes and the bound for all degrees. The checked tables are plain ASCII. Replaying the saved three census passes with the new hard cases reproduced every row. Class 2 at line 2884 remains open.

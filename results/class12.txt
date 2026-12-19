@@ -2892,7 +2892,7 @@ aaa abaBAbbAB | INFINITE | - | - | - | LIS 4 [ 0, 3 ]
 aaa abaBABaBB | FINITE | 30020760 | ? | ? | TC
 aaa abaBABBAB | INFINITE | - | - | - | DS 9 [ 0, 0, 3 ]
 aaa abaBABBBB | INFINITE | - | - | - | LIS 6 [ 0, 2, 4 ]
-aaa abaBBaBBB | UNKNOWN | - | - | - | OPEN [class 5]
+aaa abaBBaBBB | INFINITE | - | - | - | CURV [class 5]
 aaa abaBBABBB | FINITE | 84 | 84,1 | C7 : C12 | TC
 aaa abaBBBBBB | INFINITE | - | - | - | LIS-D 14 [class 6]
 aaa abAbabAbb | FINITE | 105 | 105,1 | C5 x (C7 : C3) | TC
@@ -27487,7 +27487,7 @@ aaa abb acBcBc | FINITE | 18 | 18,2 | C18 | TC
 aaa abb acBcBC | FINITE | 336 | 336,210 | C2 x ((C2 x C2 x C2) : (C7 : C3)) | TC
 aaa abb acBccc | INFINITE | - | - | - | LIS 8 [ 0, 3 ]
 aaa abb acBCBc | INFINITE | - | - | - | DS 6 [ 0, 0 ]
-aaa abb acBCCC | UNKNOWN | - | - | - | OPEN [class 5]
+aaa abb acBCCC | INFINITE | - | - | - | CURV [class 5]
 aaa abb accacc | INFINITE | - | - | - | DS 24 [ 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0 ]
 aaa abb accaCC | INFINITE | - | - | - | AB
 aaa abb accAcc | INFINITE | - | - | - | DS 24 [ 0, 0, 0, 0, 0, 0, 0 ]
@@ -34881,11 +34881,11 @@ aaa abbc aBCAc | FINITE | 57 | 57,1 | C19 : C3 | TC
 aaa abbc aBCAC | FINITE | 1080 | 1080,63 | C9 x SL(2,5) | TC
 aaa abbc aBCbb | FINITE | 1080 | 1080,63 | C9 x SL(2,5) | TC
 aaa abbc aBCbc | INFINITE | - | - | - | AB
-aaa abbc aBCbC | UNKNOWN | - | - | - | OPEN [class 5]
+aaa abbc aBCbC | INFINITE | - | - | - | CURV [class 5]
 aaa abbc aBCBB | FINITE | 3 | 3,1 | C3 | TC
 aaa abbc aBCBc | FINITE | 6 | 6,2 | C6 | TC
 aaa abbc aBCBC | FINITE | 336 | 336,210 | C2 x ((C2 x C2 x C2) : (C7 : C3)) | TC
-aaa abbc aBCCb | UNKNOWN | - | - | - | OPEN [class 5]
+aaa abbc aBCCb | INFINITE | - | - | - | CURV [class 5]
 aaa abbc aBCCB | FINITE | 336 | 336,210 | C2 x ((C2 x C2 x C2) : (C7 : C3)) | TC
 aaa abbc aBCCC | INFINITE | - | - | - | LIS 9 [ 0, 0, 3, 5 ]
 aaa abbc acacb | FINITE | 189 | 189,5 | C7 : (C9 : C3) | TC

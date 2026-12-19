@@ -1,6 +1,6 @@
 # Research guide for the last five classes
 
-The [eight census rows](../../results/five.tsv) split into two unresolved and three infinite classes. Throughout, uppercase letters are inverses. A quotient order is a lower bound for the order of a group if that group is finite.
+The [eight census rows](../../results/five.tsv) split into one unresolved class and four infinite classes. Throughout, uppercase letters are inverses. A quotient order is a lower bound for the order of a group if that group is finite.
 
 ## Class 1
 
@@ -22,6 +22,8 @@ The [structural reductions](class2.md) give a perfect normal subgroup $D$ of ind
 * [Coset and completion trials](search/arena/README.md) with resource limits and outcomes.
 
 ## Class 5
+
+The [proof of infinitude](infinite5.md) applies to all four presentations. The generators of the shift kernel with equations $x^2y^3=z$ and its rotations have infinite order, and their cyclic subgroups have pairwise trivial intersection. The [verifier](search/crown5/README.md) checks the affine action, disk replacements, matches with a 44-face sphere, and the integer curvature bounds.
 
 The [order-12 element and deficiency argument](class5.md) start from `aaa abb acBCCC`. The word $cb^{-1}$ has order 12. It corresponds to $b^{-3}a$ in `aaa abaBBaBBB`. The derived group has deficiency exactly $-1$.
 

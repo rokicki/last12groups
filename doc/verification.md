@@ -10,9 +10,9 @@ python3 -B src/verify.py
 lean/verify.sh
 ~~~
 
-The first command checks the hashes of the original files, the correspondence of all 53,700 rows, both totals and the three-row change. It also verifies the [hard-case list](../hard/hard.txt), the [index](../results/five.tsv) and the [results summary](../results/summary.md). To regenerate those four outputs, including the full current ledger, use `python3 -B src/ledger.py --write`.
+The first command checks the hashes of the original files, the correspondence of all 53,700 rows, both totals and the seven-row change. It also verifies the [hard-case list](../hard/hard.txt), the [index](../results/five.tsv) and the [results summary](../results/summary.md). To regenerate those four outputs, including the full current ledger, use `python3 -B src/ledger.py --write`.
 
-The second command includes the first. It runs the standard-library Python checks, including the [class 1 integer certificate](../hard/proof/search/crown1/README.md), the exact weight certificates, the class 5 substitutions and the class 2 closing relation. Leave Python assertions enabled. These programs check specified finite parts of the arguments. The surrounding mathematical arguments are in [hard/proof](../hard/proof/README.md).
+The second command includes the first. It runs the standard-library Python checks, including the integer certificates for [class 1](../hard/proof/search/crown1/README.md) and [class 5](../hard/proof/search/crown5/README.md), the exact weight certificates, the class 5 substitutions and the class 2 closing relation. Use Python 3.9 or newer and leave assertions enabled. The class 5 calculation used about 2.4 GB on CPython 3.15 and 3.2 GB on PyPy 3.10. These programs check specified finite parts of the arguments. The surrounding mathematical arguments are in [hard/proof](../hard/proof/README.md).
 
 The third command builds the two formal proofs using Lean 4.36.0 and its standard library. From `lean/` use `lake clean && lake build` for a fresh build. See [the Lean guide](../lean/README.md) for the theorem statements and five axiom reports.
 

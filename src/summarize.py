@@ -17,7 +17,7 @@ def render(lines):
     out = [
         "# Results", "",
         "Let $f(n)$ be the largest order of a finite group with a presentation of total relator length $n$.",
-        "Five presentations in two classes leave $f(12)$ open. The bound below is attained by three rows known to be finite.",
+        "One presentation in class 2 leaves $f(12)$ open. The bound below is attained by three rows known to be finite.",
         "",
         "| n | presentations | finite | infinite | unresolved | lower bound for f(n) | attained by |",
         "|---|---|---|---|---|---|---|",
@@ -34,7 +34,7 @@ def render(lines):
     ]
     names = {"AB": "infinite abelianisation", "DS": "derived subgroup has infinite abelianisation",
              "GH": "Gilbert-Howie family", "WT": "weight test", "SC": "small cancellation",
-             "CURV": "[Curvature proof for class 1](../hard/proof/infinite1.md)",
+             "CURV": "Curvature proofs for [class 1](../hard/proof/infinite1.md) and [class 5](../hard/proof/infinite5.md)",
              "LEAN": "Lean proofs for classes 12 and 21", "EQ": "equivalent presentation"}
     methods = Counter()
     for row in parsed:

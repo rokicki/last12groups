@@ -26,6 +26,10 @@ FIVE = {
 # A dash in the theorem column indicates that the proof is not formalized in Lean.
 RESOLVED = {
     2882: ("-", "hard/proof/infinite1.md"),
+    2895: ("-", "hard/proof/infinite5.md"),
+    27490: ("-", "hard/proof/infinite5.md"),
+    34884: ("-", "hard/proof/infinite5.md"),
+    34888: ("-", "hard/proof/infinite5.md"),
     3758: ("Class21.Census.infinite", "lean/Class21/Presentation.lean"),
     27477: ("Class12.Census.infinite", "lean/Class12/Presentation.lean"),
 }
@@ -82,7 +86,7 @@ def generate():
         after[verdict] += 1
         ledger.append(row)
     require(before == {"FINITE": 33031, "INFINITE": 20661, "UNKNOWN": 8}, "unexpected base totals")
-    require(after == {"FINITE": 33031, "INFINITE": 20664, "UNKNOWN": 5}, "unexpected current totals")
+    require(after == {"FINITE": 33031, "INFINITE": 20668, "UNKNOWN": 1}, "unexpected current totals")
     require({i for i, (old, new) in enumerate(zip(base, ledger), 1) if old != new} == set(RESOLVED),
             "changed unexpected rows")
     direct = {"AB", "TC", "DS", "LIS"}
@@ -108,8 +112,12 @@ def main():
             path.write_bytes(content)
         require(path.read_bytes() == content, f"{filename} is stale. Run src/ledger.py --write")
     pending = {number for i, (number, _) in FIVE.items() if i not in RESOLVED}
+    suffix = ""
+    if pending:
+        ids = ", ".join(map(str, sorted(pending)))
+        suffix = (" in class " if len(pending) == 1 else " in classes ") + ids
     print(f"53,700 rows, {counts['FINITE']:,} finite, {counts['INFINITE']:,} infinite, "
-          f"{counts['UNKNOWN']} open in classes {sorted(pending)}")
+          f"{counts['UNKNOWN']} open{suffix}")
     for line, (name, src) in RESOLVED.items():
         if name == "-":
             name = src
