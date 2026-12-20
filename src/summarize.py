@@ -34,7 +34,8 @@ def render(lines):
     ]
     names = {"AB": "infinite abelianisation", "DS": "derived subgroup has infinite abelianisation",
              "GH": "Gilbert-Howie family", "WT": "weight test", "SC": "small cancellation",
-             "CURV": "Curvature proofs for [class 1](../hard/proof/infinite1.md) and [class 5](../hard/proof/infinite5.md)",
+             "CURV": "Curvature proofs for [class 1](../hard/proof/infinite1.md) and [class 5](../hard/proof/infinite5.md), "
+                     "also [checked in Lean](../lean/README.md)",
              "LEAN": "Lean proofs for classes 12 and 21", "EQ": "equivalent presentation"}
     methods = Counter()
     for row in parsed:

@@ -1,5 +1,7 @@
 # Class 1 is infinite
 
+The [Lean formalization](../../lean/Last12/Class1.lean) proves the two-power theorem below and infinitude directly from the census relators. Its [proof guide](../../lean/triangles.md) explains the five finite calculations checked with Lean's native compiler. The Python check is independent.
+
 **Theorem, computer-assisted.** In
 $$
  T=\langle x,y,z\mid xy^3=z^2,\quad yz^3=x^2,\quad zx^3=y^2\rangle

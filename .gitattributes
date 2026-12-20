@@ -11,3 +11,9 @@ lean/Class21/Distances.lean linguist-generated
 doc/class12-original.txt linguist-generated
 hard/proof/search/crown1/prices.txt linguist-generated
 hard/proof/search/crown5/*.txt linguist-generated
+lean/Crown/ReadOne.lean linguist-generated
+lean/Crown/ReadFive.lean linguist-generated
+lean/Crown/Packets5/*.lean linguist-generated
+lean/Five/Guide??.lean linguist-generated
+lean/Five/Model??.lean linguist-generated
+lean/cert/*.txt linguist-generated

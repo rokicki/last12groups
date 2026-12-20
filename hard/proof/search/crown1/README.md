@@ -1,6 +1,6 @@
 # Checking class 1
 
-Read [the proof](../../infinite1.md) for the geometric argument. From the repository root run
+Read [the proof](../../infinite1.md) for the geometric argument and the [Lean guide](../../../../lean/triangles.md) for a separate formalization of the full proof. From the repository root run
 
 ~~~sh
 python3 -B hard/proof/search/crown1/verify.py

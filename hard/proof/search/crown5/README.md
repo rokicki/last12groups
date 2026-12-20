@@ -8,7 +8,7 @@ python3 -B check.py
 
 Use Python 3.9 or later with assertions enabled. The verifier uses the standard library, reads three plain ASCII tables next to the script and writes only to the terminal. On the development machine it took about one minute on PyPy 3.10 and two and a half minutes on CPython 3.15. Their peak resident sizes were about 3.2 GB and 2.4 GB. No part of this check uses GAP or the numerical optimization software used to discover the certificate.
 
-Success ends with `Class 5 certificate verified.` The verification covers the finite calculations in the proof. The diagram construction, the justification for the moves, and the deduction from Euler's formula are mathematical arguments in the text. This is a computer-assisted proof. It has no Lean formalization.
+Success ends with `Class 5 certificate verified.` The verification covers the finite calculations in the proof. The diagram construction, the justification for the moves, and the deduction from Euler's formula are mathematical arguments in the text. The [Lean proof](../../../../lean/Last12/Class5.lean) independently verifies the entire argument, including the geometry, Euler count and finite calculations. The [Lean guide](../../../../lean/triangles.md) describes the six checks using its native compiler.
 
 ## What to check first
 

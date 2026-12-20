@@ -8,9 +8,9 @@ The [historical report](../doc/hard12.md) lists the original reductions, 30 numb
 
 | Class | Two-generator form from left.txt | Status | Main references |
 |---:|---|---|---|
-| 1 | `AAA ABABBBAbb` | Infinite | [Curvature proof](proof/infinite1.md), [integer certificate](proof/search/crown1/README.md), [large quotient and perfect kernel](proof/class1.md) |
+| 1 | `AAA ABABBBAbb` | Infinite | [Curvature proof](proof/infinite1.md), [Lean](../lean/Last12/Class1.lean), [integer certificate](proof/search/crown1/README.md), [large quotient and perfect kernel](proof/class1.md) |
 | 2 | `AAA ABABBBBAb` | Open | [Shift kernel and index-four subgroup](proof/class2.md) |
-| 5 | `AAA ABAbbAbbb` | Infinite | [Curvature proof](proof/infinite5.md), [integer certificate](proof/search/crown5/README.md), [torsion and deficiency](proof/class5.md), [equivalent rows](../doc/census.md#class-5) |
+| 5 | `AAA ABAbbAbbb` | Infinite | [Curvature proof](proof/infinite5.md), [Lean](../lean/Last12/Class5.lean), [integer certificate](proof/search/crown5/README.md), [torsion and deficiency](proof/class5.md), [equivalent rows](../doc/census.md#class-5) |
 | 12 | `AAA ABBBBABBBaB` | Infinite | [Infinite-order witnesses](proof/class12proof.md), [Lean](../lean/Class12/Presentation.lean) |
 | 21 | `AAAA ABABabbb` | Infinite | [Pentagon argument](proof/class21.md), [Lean](../lean/Class21/Presentation.lean) |
 

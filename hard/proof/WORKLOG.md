@@ -57,3 +57,20 @@ Astra proved [infinitude](infinite5.md) of the four presentations in rows 2895, 
 The class 1 argument suggested looking at the whole family of cyclic equations. In class 5 a small affine image permits minimization with nonzero totals and no protected edge. It also separates all 24 vertices of a particular 44-face sphere. Matching a tree of 23 faces gives a reduction even if the matched region has holes.
 
 A numerical search suggested prices for edges, triangles and adjacent pairs of triangles. An independent implementation caught an error in pairing repeated internal edge codes. Pairing by position and solving again fixed 42 violations. The [verifier](search/crown5/README.md) checks the final prices entirely in integers, including local changes and the bound for all degrees. The checked tables are plain ASCII. Replaying the saved three census passes with the new hard cases reproduced every row. Class 2 at line 2884 remains open.
+
+### Lean proofs for classes 1 and 5
+
+Astra formalized the [class 1](../../lean/Last12/Class1.lean) and
+[class 5](../../lean/Last12/Class5.lean) arguments starting at the exact
+census relators. All five rows have explicit witnesses of infinite order.
+The [cyclic presentations](../../lean/Last12/Cyclic.lean) also satisfy
+the full two-power theorem with arbitrary integer exponents.
+
+The [proof guide](../../lean/triangles.md) gives the construction and
+the finite checks. The disk programs are checked by kernel reduction.
+The reports for the final theorems additionally include five uses of
+`native_decide` in class 1 and six in class 5. The existing Python
+verifiers are independent. All 27 generated inputs for the two proofs
+reproduce byte for byte. The seven resolved presentations have theorem
+names in [the index](../../results/five.tsv). The classification and
+method codes are unchanged.

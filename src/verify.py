@@ -4,6 +4,7 @@ import argparse
 import os
 from pathlib import Path
 import re
+import shutil
 import subprocess
 import sys
 import tempfile
@@ -25,21 +26,63 @@ def run(*cmd, cwd=ROOT, capture=False):
     return proc.stdout
 
 
-def lean():
-    report = run("lake", "build", cwd=LEAN, capture=True)
-    expected = {"Class12.infinite", "Class12.Census.distinct_powers", "Class12.Census.infinite",
-                "Class21.Census.infinite", "Class21.consistent"}
+def check_axioms(report):
+    standard = {"propext", "Classical.choice", "Quot.sound"}
+    expected = dict.fromkeys((
+        "Class12.infinite", "Class12.Census.distinct_powers", "Class12.Census.infinite",
+        "Class21.Census.infinite", "Class21.consistent",
+    ), standard)
+    for number, tables in [
+        (1, ("plain", "four", "rim", "small", "high")),
+        (5, ("basis", "columns", "keys", "directory", "budget", "links")),
+    ]:
+        native = {f"{t}_table._native.native_decide.ax_1_1" for t in tables}
+        for theorem in ["infinite", "distinct_powers", "two_powers"]:
+            expected[f"Last12.Class{number}.{theorem}"] = standard | native
     found = set()
-    for name, axioms in re.findall(r"'([^']+)' depends on axioms: \[([^\]]*)\]", report):
+    for name, axioms in re.findall(r"'([^'\n]+)' depends on axioms: \[([^\]]*)\]", report):
         if name in expected:
-            if set(axioms.split(", ")) - {"propext", "Classical.choice", "Quot.sound"}:
-                raise RuntimeError(f"unexpected axiom in {name}: {axioms}")
+            actual = {a.strip() for a in axioms.split(",")}
+            if actual != expected[name]:
+                raise RuntimeError(f"changed axiom list for {name}: {actual ^ expected[name]}")
             found.add(name)
-    if found != expected:
-        raise RuntimeError(f"missing Lean axiom reports for {expected - found}")
+    if found != set(expected):
+        raise RuntimeError(f"missing Lean axiom reports for {set(expected) - found}")
+    print(f"Checked {len(found)} Lean axiom reports for classes 1, 5, 12 and 21.")
+
+
+def lean():
+    check_axioms(run("lake", "build", cwd=LEAN, capture=True))
+
+
+def triangular_tables():
+    """Recreate the input data and generated modules outside the checkout."""
+    with tempfile.TemporaryDirectory() as out:
+        root = Path(out)
+        dest = root / "lean"
+        for name in ["crown1", "crown5"]:
+            shutil.copytree(RESULTS / "search" / name, root / "hard/proof/search" / name)
+        (dest / "cert").mkdir(parents=True)
+        (dest / "Five").mkdir()
+        (dest / "Crown").mkdir()
+        for src in (LEAN / "cert").glob("*.py"):
+            shutil.copyfile(src, dest / "cert" / src.name)
+        shutil.copyfile(LEAN / "Crown/Tables.lean", dest / "Crown/Tables.lean")
+        run(*PY, "cert/shards.py", "1", "5", cwd=dest)
+        for name in ["prices1", "ends1", "orbs", "columns5"]:
+            run(*PY, f"cert/{name}.py", cwd=dest)
+        files = [p.relative_to(LEAN) for pattern in (
+            "Crown/ReadOne.lean", "Crown/ReadFive.lean", "Crown/Packets5/Batch*.lean",
+            "Five/Model??.lean", "Five/Guide??.lean", "cert/*.txt",
+        ) for p in LEAN.glob(pattern)]
+        for rel in files:
+            if (LEAN / rel).read_bytes() != (dest / rel).read_bytes():
+                raise RuntimeError(f"generated data differ in {rel}")
+        print(f"All {len(files)} generated files for classes 1 and 5 match.")
 
 
 def regenerate():
+    triangular_tables()
     sys.path.insert(0, str(RESULTS))
     import generate_potentials
     if generate_potentials.generate().encode("utf-8") != (LEAN / "Class12/Potentials.lean").read_bytes():
@@ -49,7 +92,7 @@ def regenerate():
         for name in ["Table.lean", "Distances.lean"]:
             if (Path(out) / name).read_bytes() != (LEAN / "Class21" / name).read_bytes():
                 raise RuntimeError(f"class 21 {name} differs")
-    print("All three generated Lean files match.")
+    print("All three generated files for classes 12 and 21 match.")
 
 
 def gap():
@@ -68,7 +111,7 @@ def gap():
 
 def main():
     cli = argparse.ArgumentParser(description=__doc__)
-    cli.add_argument("--lean", action="store_true", help="build Lean proofs and check five axiom reports")
+    cli.add_argument("--lean", action="store_true", help="build four Lean proofs and check eleven axiom reports")
     cli.add_argument("--sympy", action="store_true", help="also check dimension-three identities")
     cli.add_argument("--tables", action="store_true", help="regenerate Lean data in scratch space (NumPy, SciPy)")
     cli.add_argument("--gap", action="store_true", help="also run four GAP checks (requires ANUPQ)")

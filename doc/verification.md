@@ -10,11 +10,11 @@ python3 -B src/verify.py
 lean/verify.sh
 ~~~
 
-The first command checks the hashes of the original files, the correspondence of all 53,700 rows, both totals and the seven-row change. It also verifies the [hard-case list](../hard/hard.txt), the [index](../results/five.tsv) and the [results summary](../results/summary.md). To regenerate those four outputs, including the full current ledger, use `python3 -B src/ledger.py --write`.
+The first command checks the hashes of the original files, the correspondence of all 53,700 rows, both totals and the seven-row change. For the five rows of classes 1 and 5 it checks the [literal Lean relators](../lean/Crown/Census.lean) against the archived presentations. It also verifies the [hard-case list](../hard/hard.txt), the [index](../results/five.tsv) and the [results summary](../results/summary.md). To regenerate those four outputs, including the full current ledger, use `python3 -B src/ledger.py --write`.
 
 The second command includes the first. It runs the standard-library Python checks, including the integer certificates for [class 1](../hard/proof/search/crown1/README.md) and [class 5](../hard/proof/search/crown5/README.md), the exact weight certificates, the class 5 substitutions and the class 2 closing relation. Use Python 3.9 or newer and leave assertions enabled. The class 5 calculation used about 2.4 GB on CPython 3.15 and 3.2 GB on PyPy 3.10. These programs check specified finite parts of the arguments. The surrounding mathematical arguments are in [hard/proof](../hard/proof/README.md).
 
-The third command builds the two formal proofs using Lean 4.36.0 and its standard library. From `lean/` use `lake clean && lake build` for a fresh build. See [the Lean guide](../lean/README.md) for the theorem statements and five axiom reports.
+The third command builds all four proofs using Lean 4.36.0 and its standard library. Keep the repository layout intact. The class 5 proof reads [prices.txt](../hard/proof/search/crown5/prices.txt) at build time. From `lean/` use `lake clean && lake build` for a fresh build. The disk and price checks take several minutes. See [the Lean guide](../lean/README.md) for the theorem statements and the trust placed in the native compiler.
 
 ## Optional checks
 
@@ -26,9 +26,9 @@ Each option can be used independently.
 
 | Option | Dependencies and coverage |
 |---|---|
-| `--lean` | Runs `lake build` and checks all five printed axiom lists. |
+| `--lean` | Runs `lake build` and checks eleven named axiom lists. Both missing and unexpected dependencies fail the check. |
 | `--sympy` | Uses SymPy to check the matrix identities for the three-dimensional arguments. |
-| `--tables` | Regenerates the three Lean data files in memory or temporary storage and compares them byte for byte. Uses NumPy and SciPy. |
+| `--tables` | Regenerates 27 files for classes 1 and 5 in temporary storage, plus three for classes 12 and 21. Compares them byte for byte. NumPy and SciPy are needed for the class 21 data. |
 | `--gap` | Uses GAP and ANUPQ for the class 1 quotient, class 2 kernel, class 5 tower and class 12 quotients. The class 2 check also uses ACE if installed. |
 
 The checks were tested with Python 3.12 and GAP 4.13.0. The two larger calculations have separate guides because they also require a C++17 compiler, FLINT and GMP.
@@ -66,4 +66,4 @@ By default this uses the saved enumeration. Add `--enumerate` to regenerate it a
 
 The driver saves the three intermediate files as `p1.txt`, `p2.txt` and `p3.txt` under `results/_replay/`. It applies [hard/hard.txt](../hard/hard.txt) only to remaining undecided rows and writes `class12-replayed.txt` there. Use `--work PATH` for another directory and `--from-passes` to check an existing set of three pass files without rerunning GAP. The comparison reports differences in metadata separately because structure descriptions or subgroup choices can vary with GAP versions.
 
-The 65 follow-up rows are inputs to this replay. The [historical report](hard12.md) explains the earlier resolutions and identifies which evidence came from the original working files. The [curvature proof for class 1](../hard/proof/infinite1.md) and the [two Lean proofs](../lean/README.md) establish the three later changes independently of GAP.
+The 65 follow-up rows are inputs to this replay. The [historical report](hard12.md) explains the earlier resolutions and identifies which evidence came from the original working files. The [four Lean proofs](../lean/README.md) establish all seven later changes independently of GAP.

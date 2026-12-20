@@ -1,9 +1,34 @@
 name = "Class12"
 version = "0.1.0"
-defaultTargets = ["Class12","Class21"]
+defaultTargets = ["Class12","Class21","Last12"]
 
 [[lean_lib]]
 name = "Class12"
 
 [[lean_lib]]
 name = "Class21"
+
+[[lean_lib]]
+name = "Class1"
+roots = ["Class1.Powers"]
+
+[[lean_lib]]
+name = "Class2"
+roots = ["Class2.Group"]
+
+[[lean_lib]]
+name = "Crown"
+
+[[lean_lib]]
+name = "CrownCheck"
+precompileImports = true
+
+[[lean_lib]]
+name = "Last12"
+
+[[lean_lib]]
+name = "Five"
+
+[[lean_lib]]
+name = "FiveCheck"
+precompileImports = true

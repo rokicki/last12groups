@@ -23,13 +23,13 @@ FIVE = {
     34884: (5, "aaa abbc aBCbC"),
     34888: (5, "aaa abbc aBCCb"),
 }
-# A dash in the theorem column indicates that the proof is not formalized in Lean.
+# Keep the original method codes even when a later formalization is available.
 RESOLVED = {
-    2882: ("-", "hard/proof/infinite1.md"),
-    2895: ("-", "hard/proof/infinite5.md"),
-    27490: ("-", "hard/proof/infinite5.md"),
-    34884: ("-", "hard/proof/infinite5.md"),
-    34888: ("-", "hard/proof/infinite5.md"),
+    2882: ("Last12.Class1.infinite", "lean/Last12/Class1.lean"),
+    2895: ("Last12.Class5.infinite", "lean/Last12/Class5.lean"),
+    27490: ("Last12.Class5.infinite", "lean/Last12/Class5.lean"),
+    34884: ("Last12.Class5.infinite", "lean/Last12/Class5.lean"),
+    34888: ("Last12.Class5.infinite", "lean/Last12/Class5.lean"),
     3758: ("Class21.Census.infinite", "lean/Class21/Presentation.lean"),
     27477: ("Class12.Census.infinite", "lean/Class12/Presentation.lean"),
 }
@@ -50,6 +50,7 @@ def read_original(name):
 def generate():
     presentations = read_original("pres12.txt")
     base = read_original("class12-original.txt")
+    literals = (ROOT / "lean/Crown/Census.lean").read_text(encoding="utf-8").splitlines()
     require(len(presentations) == len(set(presentations)) == len(base) == 53700,
             "wrong number of presentations or duplicate presentation")
     classes = (ROOT / "hard" / "left.txt").read_text().splitlines()
@@ -74,8 +75,14 @@ def generate():
             if i in RESOLVED:
                 theorem, src = RESOLVED[i]
                 require((ROOT / src).is_file(), f"missing {src}")
-                if theorem == "-":
-                    notes = src
+                if number in (1, 5):
+                    notes = f"hard/proof/infinite{number}.md"
+                    require((ROOT / notes).is_file(), f"missing {notes}")
+                    require(theorem == f"Last12.Class{number}.infinite", f"wrong theorem on line {i}")
+                    words = ["[" + ",".join("." + c for c in w) + "]" for w in word.split()]
+                    third = "true" if "c" in word.lower() else "false"
+                    declaration = f"def row{i} : Pres {third} := [{','.join(words)}]"
+                    require(declaration in literals, f"Lean relators differ on line {i}")
                     method = f"CURV [class {number}]"
                 else:
                     require(theorem == f"Class{number}.Census.infinite", f"wrong theorem on line {i}")
@@ -118,9 +125,7 @@ def main():
         suffix = (" in class " if len(pending) == 1 else " in classes ") + ids
     print(f"53,700 rows, {counts['FINITE']:,} finite, {counts['INFINITE']:,} infinite, "
           f"{counts['UNKNOWN']} open{suffix}")
-    for line, (name, src) in RESOLVED.items():
-        if name == "-":
-            name = src
+    for line, (name, _) in RESOLVED.items():
         print(f"  {line:5}  {FIVE[line][1]:16}  {name}")
 
 

@@ -7,7 +7,7 @@ The total length is $3+3+6=12$. Row numbers are one-based and agree across the t
 | File | Contents |
 |---|---|
 | [pres12.txt](../data/pres12.txt) | All 53,700 canonical presentations in census order |
-| [class12.txt](../results/class12.txt) | Current six-column ledger, including both curvature proofs and the two Lean results |
+| [class12.txt](../results/class12.txt) | Current six-column ledger, including seven rows with [Lean proofs](../lean/README.md) |
 | [class12-original.txt](class12-original.txt) | Original six-column ledger with the eight previously undecided rows |
 | [five.tsv](../results/five.tsv) | All eight rows with stable class numbers, two-generator forms, current verdicts, research notes and theorem names |
 
@@ -47,8 +47,8 @@ The delimiter is ` | ` with a space on either side of the vertical bar. There is
 | `EQ` | Equivalent presentation |
 | `KBX` | Knuth-Bendix completion |
 | `GH`, `WT`, `SC` | Gilbert-Howie family, weight test, or small cancellation |
-| `CURV` | Curvature argument with an integer certificate for [class 1](../hard/proof/infinite1.md) or [class 5](../hard/proof/infinite5.md) |
-| `LEAN` | The corresponding theorem was checked in Lean |
+| `CURV` | Curvature argument with an integer certificate for [class 1](../hard/proof/infinite1.md) or [class 5](../hard/proof/infinite5.md), subsequently [formalized in Lean](../lean/triangles.md) |
+| `LEAN` | Original Lean proofs for classes 12 and 21 |
 | `OPEN` | Finiteness is unresolved |
 
 ## The eight rows

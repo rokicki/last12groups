@@ -16,7 +16,7 @@ A large quotient of an open case gives a lower bound on the order of that group 
 | proof | presentations |
 |---|---|
 | infinite abelianisation | 10205 |
-| Curvature proofs for [class 1](../hard/proof/infinite1.md) and [class 5](../hard/proof/infinite5.md) | 5 |
+| Curvature proofs for [class 1](../hard/proof/infinite1.md) and [class 5](../hard/proof/infinite5.md), also [checked in Lean](../lean/README.md) | 5 |
 | derived subgroup has infinite abelianisation | 10099 |
 | Gilbert-Howie family | 4 |
 | Lean proofs for classes 12 and 21 | 2 |

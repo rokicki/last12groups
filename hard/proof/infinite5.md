@@ -1,5 +1,7 @@
 # Class 5 is infinite
 
+The [Lean formalization](../../lean/Last12/Class5.lean) proves the two-power theorem below and infinitude directly from all four census presentations. Its [proof guide](../../lean/triangles.md) explains the six finite calculations checked with Lean's native compiler. The Python check is independent.
+
 **Theorem, computer-assisted.** Put
 $$
  T=\langle x,y,z\mid x^2y^3=z,\quad y^2z^3=x,\quad z^2x^3=y\rangle.

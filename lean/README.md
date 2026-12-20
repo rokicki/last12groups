@@ -1,4 +1,30 @@
-# Lean proof of infinitude for classes 12 and 21
+# Lean proofs of infinitude for classes 1, 5, 12 and 21
+
+**Class 1.** [Last12.Class1.infinite](Last12/Class1.lean) proves infinitude directly for row 2882, `aaa ababbbaBB`. The companion theorem `distinct_powers` proves that the natural powers of $b$ are all distinct. See the [class 1 proof](../hard/proof/infinite1.md).
+
+**Class 5.** [Last12.Class5.infinite](Last12/Class5.lean) proves the conjunction of four infinitude statements. Its companion `distinct_powers` supplies a witness on each of the [literal census rows](Crown/Census.lean).
+
+| Row | Relators | Generator of infinite order |
+|---:|---|---|
+| [2895](../results/class12.txt#L2895) | `aaa abaBBaBBB` | $b$ |
+| [27490](../results/class12.txt#L27490) | `aaa abb acBCCC` | $c$ |
+| [34884](../results/class12.txt#L34884) | `aaa abbc aBCbC` | $b$ |
+| [34888](../results/class12.txt#L34888) | `aaa abbc aBCCb` | $b$ |
+
+In both classes, [Crown.Census](Crown/Census.lean) forms the quotient of signed words by free cancellation and the listed relators. The proposition `Infinite` means no finite list exhausts that quotient. Each group with two generators has only four signed letters.
+
+**The two-power theorem.** For each of the cyclic presentations below, impose the given equation and its two cyclic shifts. The theorems `Last12.Class1.two_powers` and `Last12.Class5.two_powers` use the [three-generator word quotients](Last12/Cyclic.lean).
+
+| Class | Equation |
+|---:|---|
+| [1](../hard/proof/infinite1.md) | $xy^3=z^2$ |
+| [5](../hard/proof/infinite5.md) | $x^2y^3=z$ |
+
+If $i,j$ are different generator names and $r,s$ are integers, then
+$$
+i^r j^s=1\quad\Longrightarrow\quad r=s=0.
+$$
+This gives infinite order and pairwise trivial intersection of the three cyclic subgroups. The [guide to the triangular proofs](triangles.md) follows the diagram construction, disk replacements, curvature bounds and deduction from Euler's formula.
 
 **Class 12.** The presentation is [census entry 27477](../results/class12.txt#L27477), with generators $a,b,c$ and relators $aaa,abb,acbccc$. Both $cb^2$ and $cb^3$ have infinite order. See [the mathematical outline](../hard/proof/class12proof.md).
 
@@ -13,9 +39,20 @@ cd lean
 lake build
 ```
 
-This directory is a standalone Lean 4.36.0 package. It needs the standard library included with the Lean toolchain. There is no Mathlib checkout or external data dependency. Use `lake clean && lake build` for a complete rebuild.
+Lean 4.36.0 and its standard library suffice. Keep the checkout together. Lean reads the [local integer inputs](cert/) and the [class 5 prices](../hard/proof/search/crown5/prices.txt) at build time. The build does not invoke Python, a solver or Mathlib. A clean build can take several minutes. Run `lake clean` first to force a complete rebuild. To select individual proofs, use `lake build Last12.Class1`, `lake build Last12.Class5`, `lake build Class12` or `lake build Class21`.
 
-[Class12.lean](Class12.lean) prints the axiom dependencies of three theorems. [Class21.lean](Class21.lean) prints the dependencies of two more. All five reports should contain only `propext`, `Classical.choice` and `Quot.sound`. Every finite table check uses kernel reduction. No external program needs to run after the build.
+### What the axiom reports mean
+
+[Class12.lean](Class12.lean) prints reports for three theorems and [Class21.lean](Class21.lean) for two. All five use only `propext`, `Classical.choice` and `Quot.sound`. Every finite check in those proofs uses kernel reduction.
+
+For [class 1](Last12/Class1.lean) and [class 5](Last12/Class5.lean), `#print axioms` reports those three axioms and the following uses of `native_decide`. These checks trust Lean's compiler and runtime. The theorem statements have no unproved hypotheses. Lean checks the mathematical implications of the tests, the coverage of the local configurations, the arbitrary-degree arguments, and all 66,480 marked and oriented disk records. The disk checks themselves use `decide +kernel`.
+
+| Class | Native checks | Meaning |
+|---:|---|---|
+| 1 | [plain and four](CrownCheck/Faces.lean), [rim](CrownCheck/Rims.lean), [small](CrownCheck/Small.lean), [high](CrownCheck/High.lean) | Triangle and patch transfers, vertex bounds in every degree |
+| 5 | [basis](FiveCheck/Basis.lean), [columns](FiveCheck/Columns.lean), [keys](FiveCheck/Keys.lean), [directory](FiveCheck/Directory.lean), [budget](FiveCheck/Budgets.lean), [links](FiveCheck/RimTest.lean) | Local tables and exclusions, vertex budgets, edge and rim accounting |
+
+Each native verification appears as an axiom such as `plain_table._native.native_decide.ax_1_1`. Every class 1 report for `infinite`, `distinct_powers` and `two_powers` contains exactly the same five additional dependencies. The corresponding class 5 reports contain six. From the repository root, `python3 -B src/verify.py --lean` runs the independent Python checks, builds all four formalizations and checks these eleven reports against explicit lists. The [verification instructions](../doc/verification.md) also explain how to regenerate the data. The correctness of the proofs does not require assuming that any proposed price, exclusion, or list of configurations is correct.
 
 ## Class 12 statements to inspect
 
